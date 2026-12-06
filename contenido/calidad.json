@@ -3,12 +3,12 @@
   "_nota": "Fuente de los índices de calidad que build.py pinta en la ficha y en la tarjeta de cada app. pruebas = nº de pruebas automatizadas (todas pasan); cobertura_codigo = % de líneas del código instrumentado; cobertura_app = % de líneas de toda la app (sin generados); tiempo_s = duración del banco (dotnet test, sin compilar); llm_h = horas aproximadas de trabajo del LLM; fecha = día de la medición. Opcionales, para las pruebas de interfaz: ui_pruebas y ui_tiempo_s. Un campo que falta no se pinta. Se actualiza en el mismo ciclo que el README (General §8.6).",
   "_metodo_llm": "Tiempo activo del LLM medido en las transcripciones de Claude Code (sesiones principales y subagentes, 2026-08-29 a 2026-09-30): suma de huecos < 5 min entre un mensaje y el siguiente cuando este es del asistente o un resultado de herramienta (los huecos que terminan en un mensaje de Josep, en una pregunta al usuario o en la espera de un subagente no cuentan). Cada hueco se atribuye a las apps cuyas rutas aparecen en ese mensaje o en la llamada a herramienta que produjo el resultado; si no nombra ninguna, se reparte en proporción a lo que sí se atribuyó en el mismo turno, o al cwd. El trabajo anterior al 2026-08-29 (transcripciones ya borradas) se estima con los días con commits en git: 1,5 h el día de creación, 0,41 h por día normal (media medida en el periodo cubierto) y 0,25 h en días de sincronización masiva.",
   "credentials": {
-    "pruebas": 484,
-    "cobertura_codigo": 92.1,
-    "cobertura_app": 90.7,
-    "tiempo_s": 42,
-    "llm_h": 13,
-    "fecha": "2026-11-25"
+    "pruebas": 489,
+    "cobertura_codigo": 96.1,
+    "cobertura_app": 90.8,
+    "tiempo_s": 64,
+    "llm_h": 14,
+    "fecha": "2026-12-06"
   },
   "familytogether": {
     "pruebas": 515,
@@ -19,12 +19,12 @@
     "fecha": "2026-10-06"
   },
   "filemanager": {
-    "pruebas": 340,
-    "cobertura_codigo": 99.4,
-    "cobertura_app": 93.8,
-    "tiempo_s": 7,
+    "pruebas": 533,
+    "cobertura_codigo": 93.0,
+    "cobertura_app": 90.4,
+    "tiempo_s": 9,
     "llm_h": 5.5,
-    "fecha": "2026-11-25"
+    "fecha": "2026-12-01"
   },
   "hiker": {
     "pruebas": 219,
@@ -60,11 +60,10 @@
   },
   "phonemirror": {
     "pruebas": 223,
-    "cobertura_codigo": 93.3,
-    "cobertura_app": 93.3,
-    "tiempo_s": 48,
+    "cobertura_app": 92.2,
+    "tiempo_s": 98,
     "llm_h": 5,
-    "fecha": "2026-10-03"
+    "fecha": "2026-12-06"
   },
   "quitsmoke": {
     "pruebas": 73,
@@ -85,20 +84,19 @@
     "ui_tiempo_s": 30
   },
   "smsforwarder": {
-    "pruebas": 266,
+    "pruebas": 270,
     "cobertura_codigo": 99.6,
-    "cobertura_app": 90.3,
-    "tiempo_s": 5,
-    "llm_h": 8,
-    "fecha": "2026-11-25"
+    "cobertura_app": 90.8,
+    "tiempo_s": 6,
+    "llm_h": 9,
+    "fecha": "2026-12-06"
   },
   "taskmanager": {
-    "pruebas": 454,
-    "cobertura_codigo": 97.0,
-    "cobertura_app": 95.5,
-    "tiempo_s": 220,
+    "pruebas": 493,
+    "cobertura_app": 95.0,
+    "tiempo_s": 387,
     "llm_h": 27,
-    "fecha": "2026-10-07",
+    "fecha": "2026-12-06",
     "ui_pruebas": 6,
     "ui_tiempo_s": 114
   },
@@ -147,21 +145,19 @@
     "ui_tiempo_s": 19
   },
   "screenshare": {
-    "pruebas": 153,
-    "cobertura_codigo": 92.5,
-    "cobertura_app": 52,
-    "tiempo_s": 16,
+    "pruebas": 219,
+    "cobertura_app": 82.8,
+    "tiempo_s": 46,
     "llm_h": 1.5,
-    "fecha": "2026-10-13",
+    "fecha": "2026-11-27",
     "ui_pruebas": 10,
-    "ui_tiempo_s": 35
+    "ui_tiempo_s": 84
   },
   "scanner": {
-    "pruebas": 113,
-    "cobertura_codigo": 98.7,
-    "cobertura_app": 90.5,
-    "tiempo_s": 6,
-    "fecha": "2026-10-21",
+    "pruebas": 125,
+    "cobertura_app": 84.6,
+    "tiempo_s": 13,
+    "fecha": "2026-12-06",
     "ui_pruebas": 9,
     "ui_tiempo_s": 55
   }

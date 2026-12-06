@@ -4,7 +4,7 @@
 - lema: Tus contraseñas y códigos de verificación, cifrados y solo tuyos, en móvil y PC.
 - github: https://github.com/donki/Credentials
 - tiendas:
-  - Google Play (no publicada): la app todavía no está creada en Play Console; la URL prevista sería https://play.google.com/store/apps/details?id=com.socratic.credentials, que hoy da 404 (fuentes: D:\sOCProjects\09-PENDIENTE-Credentials.md punto 8, D:\sOCProjects\03-TAREAS-Credentials.md punto 1, README.md; comprobado el 2026-09-25).
+  - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.credentials (en producción desde la 2026.12.01.00; README.md, 2026-12-06)
   - Microsoft Store (publicada): https://apps.microsoft.com/detail/9NDVHX1H2739 (Josep, 2026-09-29: «En Microsoft Store», 240 mercados, gratis; ficha pública comprobada). Ojo: la versión de la Store no puede usar las extensiones de navegador; para eso hace falta la versión EXE de GitHub (README.md).
   - Edge Add-ons (publicada el 2026-09-24): https://microsoftedge.microsoft.com/addons/detail/soc-credentials/pcilggpjodagihemfbimfbnnmlbfhfbk (fuentes: 09-PENDIENTE-Credentials.md punto 7, CHANGELOG.md 2026.09.24.04, README.md; la URL responde 200 el 2026-09-25).
   - Chrome Web Store: no aplica; Chrome no se admite (decisión de Josep del 2026-11-25: su tienda cobra por publicar).
@@ -36,7 +36,7 @@ Puedes traer todo lo que ya tenías: importa desde los navegadores, desde otros 
 
 ### Primera puesta en marcha
 
-1. Instala la aplicación. Android: el APK de las releases de GitHub. Windows: desde la [Microsoft Store](https://apps.microsoft.com/detail/9NDVHX1H2739), que la mantiene al día sola, o el EXE de las releases de GitHub. **Si quieres las extensiones del navegador, usa el EXE**: la versión de la Microsoft Store no puede conectar con ellas (Windows no le deja registrar el puente con el navegador).
+1. Instala la aplicación. Android: desde [Google Play](https://play.google.com/store/apps/details?id=com.socratic.credentials), que la mantiene al día sola, o el APK de las releases de GitHub. Windows: desde la [Microsoft Store](https://apps.microsoft.com/detail/9NDVHX1H2739), que la mantiene al día sola, o el EXE de las releases de GitHub. **Si quieres las extensiones del navegador, usa el EXE**: la versión de la Microsoft Store no puede conectar con ellas (Windows no le deja registrar el puente con el navegador).
 2. Pantalla **Crea tu bóveda**: escribe una **Contraseña maestra** (al menos 8 caracteres) y **Repite la contraseña maestra**, y pulsa **Crear**. Es la única llave de todo: nadie puede recuperarla, tampoco nosotros. Apúntala en un sitio seguro.
 3. Tras el primer desbloqueo se abre sola la **Guía de configuración**. Cada paso tiene un botón que lo hace por ti (o te lleva a la pantalla del sistema) y se marca como **Hecho** solo; los opcionales van marcados como **Opcional**. Botones **Anterior**, **Siguiente** y **Terminar**. Puedes volver a ella desde el menú.
    - En Windows: **Siempre a mano** (arrancar con Windows y quedarse junto al reloj), **Contraseñas en las aplicaciones** (activar el relleno de escritorio), el paso de la **extensión** de cada navegador instalado, **Apaga el gestor del navegador** y **Tus contraseñas en todos tus dispositivos** (nube).

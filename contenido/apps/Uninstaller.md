@@ -7,7 +7,7 @@
   - Google Play (producción, versión 2026.11.25.00 enviada a revisión el 2026-11-25): https://play.google.com/store/apps/details?id=com.socratic.uninstaller
   - Microsoft Store (publicada): https://apps.microsoft.com/detail/9PL3VQZDHBFH
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/Uninstaller/releases (última: v2026.11.25.0, con el APK de Android, sOCUninstaller.exe, el zip y el MSIX de Windows)
+- descarga_alternativa: https://github.com/donki/Uninstaller/releases (última: v2026.12.13.00, con el APK de Android, sOCUninstaller.exe, el zip y el MSIX de Windows)
 
 ## Descripción
 

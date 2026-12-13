@@ -7,7 +7,7 @@
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.txtreader (ficha pública accesible el 2026-09-25; paquete en TXTReader.csproj y Mobile/GooglePlayConsole/TXTReader/ficha.md; la pista alpha de prueba cerrada también existe según GRUPOS-VERIFICADORES.md)
   - Microsoft Store: no publicada (no hay ficha en Mobile/MicrosoftStore ni versión para Windows)
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/TXTReader/releases (última: v2026.09.14.0, APK)
+- descarga_alternativa: https://github.com/donki/TXTReader/releases (última: v2026.12.13.0, APK)
 
 ## Description
 

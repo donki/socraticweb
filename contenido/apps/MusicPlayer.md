@@ -6,8 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.musicplayer — solo en la pista de prueba cerrada (alpha 2026091401), sin producción; la página pública de Play aún no existe (devuelve 404 a 2026-09-25) (fuente: D:\sOCProjects\04-PENDIENTE-MusicPlayer.md; paquete en MusicPlayer.csproj y README.md)
   - Microsoft Store: no publicada (solo Android; no hay ficha ni ID de Store en el proyecto)
-- descarga_alternativa: https://github.com/donki/MusicPlayer/releases
-
+- descarga_alternativa: https://github.com/donki/MusicPlayer/releases (última: v2026.12.13.0, APK)
 ## Descripción
 Music Player reproduce la música que ya tienes guardada en el móvil, sin cuentas, sin anuncios y sin suscripciones: solo tu biblioteca. La ordena por grupo (o por compositor, si escuchas música clásica), te deja buscar al momento y hacer tus propias listas, incluida una de favoritas.
 

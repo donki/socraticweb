@@ -6,7 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.hiker — solo en la pista de prueba cerrada (alpha 2026091202 publicada; la 2026091902 sigue en borrador), sin producción; la página pública de Play aún no existe (devuelve 404 a 2026-09-25) (fuente: D:\sOCProjects\05-PENDIENTE-Hiker.md; paquete en Hiker.csproj y GooglePlayConsole\Hiker\ficha.md)
   - Microsoft Store: no publicada (solo Android; no hay ficha ni ID de Store en el proyecto)
-- descarga_alternativa: https://github.com/donki/Hiker/releases (última: v2026.09.19.02, APK)
+- descarga_alternativa: https://github.com/donki/Hiker/releases (última: v2026.12.13.00, APK)
 
 ## Descripción
 Hiker es tu compañero de senderismo: graba la ruta que recorres sobre un mapa a pantalla completa, la guarda en tu móvil y te ayuda a seguirla la próxima vez, diciéndote cuánto te queda y avisándote si te sales del camino.

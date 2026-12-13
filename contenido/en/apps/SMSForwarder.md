@@ -6,8 +6,7 @@
 - tiendas:
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.smsforwarder — en la tienda aparece como «SMS Forwarder: Mensajes»; en producción está la 2026.09.22.2 y las 2026.09.23.8 / 2026.09.24.x están enviadas a revisión (fuente: D:\sOCProjects\TAREAS.md, entradas 2026.09.22.2 y 2026.09.24.0/.1 y apartado «SMS Forwarder no tiene fichero propio»; título comprobado en la página pública de Play el 2026-09-25; paquete en SMSForwarder.csproj)
   - Microsoft Store: no publicada (solo Android; no hay ficha ni ID de Store en el proyecto)
-- descarga_alternativa: https://github.com/donki/SMSForwarder/releases
-
+- descarga_alternativa: https://github.com/donki/SMSForwarder/releases (última: v2026.12.13.00, APK)
 ## Description
 SMS Forwarder is a full-featured SMS app that you can set as your phone's messaging app: you receive, read, write, reply to and delete your SMS from it, with a notification in the notification bar every time a new one arrives.
 

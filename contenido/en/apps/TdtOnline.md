@@ -6,7 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.tdtonline — solo en la pista de prueba cerrada (alpha, versión 2026091301 publicada y 2026091302 en borrador); la página pública da 404 hasta que pase a producción, lo que exige antes 12 probadores durante 14 días (fuentes: D:\sOCProjects\07-PENDIENTE-TdtOnline.md, README.md; comprobado el 2026-09-25 que la URL pública devuelve 404). En Play figura como «TDT Online: TV en directo» (Mobile\GooglePlayConsole\TdtOnline\ficha.md).
   - Microsoft Store: no aplica (solo Android).
-- descarga_alternativa: https://github.com/donki/TdtOnline/releases (APK; última: v2026.09.13.2)
+- descarga_alternativa: https://github.com/donki/TdtOnline/releases (APK; última: v2026.12.13.0)
 
 ## Description
 

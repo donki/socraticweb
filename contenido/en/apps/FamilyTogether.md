@@ -6,7 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.familytogether — solo en la pista de prueba cerrada, para probadores; sin producción todavía (fuente: D:\sOCProjects\09-TAREAS-FamilyTogether.md, 2026-11-16)
   - Microsoft Store: no publicada (solo Android)
-- descarga_alternativa: https://github.com/donki/FamilyTogether/releases (última: v2026.11.05.00, APK; Android 7.0 o posterior, también móviles de 32 bits)
+- descarga_alternativa: https://github.com/donki/FamilyTogether/releases (última: v2026.12.13.00, APK; Android 7.0 o posterior, también móviles de 32 bits)
 
 ## Description
 Family Together lets the people in a closed group (your family, your friends) see where each other is. The map shows each member's last position with the time and their phone's battery level, and in the history you can see where each person went over the last 30 days, with the route snapped to the streets and the stops marked.

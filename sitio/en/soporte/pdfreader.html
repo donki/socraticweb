@@ -61,7 +61,7 @@
 <h3 id="getting-started" class="wp-block-heading has-medium-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--40);font-weight:700;line-height:1.25">Getting started</h3>
 
 <ol class="wp-block-list">
-<li>Install the app. While it's in closed testing, you can get it through the Google Play tester invitation link or with the APK from the GitHub releases.</li>
+<li>Install the app from Google Play or with the APK from the GitHub releases.</li>
 <li>Open it. It won't ask for any permission: documents are chosen with the system file picker, which only gives access to the file you pick.</li>
 <li>The language follows your phone's (Spanish if your phone is in Spanish; otherwise, English). You can change it in "About" › "Language".</li>
 <li>If you're online, it checks for a newer version at startup and lets you know.</li>
@@ -90,14 +90,24 @@
 
 <h3 id="reader" class="wp-block-heading has-medium-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--40);font-weight:700;line-height:1.25">Reader</h3>
 
+<p>Top bar, to the right of the document name:</p>
+
+<ul class="wp-block-list">
+<li><strong>Bookmark (Add bookmark / Remove bookmark)</strong>: if the page isn't bookmarked, it asks for a name with "Page N" already filled in and saves it with <strong>Save</strong>. If it is, it removes the bookmark. The icon shows whether the page you're looking at has a bookmark.</li>
+<li><strong>List (Bookmarks, or Contents and bookmarks)</strong>: opens a panel over the page. If the PDF has an outline, it has two tabs, <strong>Contents</strong> and <strong>Bookmarks</strong>, and the first time it opens on the contents. In the contents each entry is indented by level, with its page; tap it to go there. In the bookmarks, tap one to go to its page, the <strong>pencil</strong> to rename it and the <strong>X</strong> to remove it (it asks for confirmation). Close the panel with its X, by tapping the dark area or with Back.</li>
+<li><strong>Share</strong>: sends the PDF to another app.</li>
+</ul>
+
 <p>Bottom bar, from left to right:</p>
 
 <ul class="wp-block-list">
+<li><strong>Thumbnails (Show / Hide thumbnails)</strong>: shows or hides a column with small versions of the pages. The current page is highlighted; tap another to go to it. On a tablet or in landscape the column sits beside the page; on a phone in portrait it goes over the page and Back closes it. The app remembers whether you left it open.</li>
 <li><strong>Left arrow (Previous)</strong>: previous page.</li>
-<li><strong>Minus (Zoom out)</strong>: zooms out.</li>
 <li><strong>Page number ("3 / 20")</strong>: tap it to open "Go to page: Enter a number between 1 and N". Type the number and tap <strong>Go</strong>. If it isn't valid, you'll see "Invalid page".</li>
-<li><strong>Plus (Zoom in)</strong>: zooms in, up to 4x.</li>
 <li><strong>Right arrow (Next)</strong>: next page.</li>
+<li><strong>Minus (Zoom out)</strong>, <strong>zoom percentage</strong> and <strong>Plus (Zoom in)</strong>: change the zoom, up to 4x.</li>
+<li><strong>Fit</strong>: switches between "Whole page", "Fit to width" and "Actual size (100%)".</li>
+<li><strong>Immersive reading</strong>: hides the bars to read full screen (the thumbnails are hidden too).</li>
 <li><strong>Magnifying glass (Search)</strong>: opens the search bar. It only appears on Android 15 or later.</li>
 </ul>
 
@@ -159,8 +169,12 @@
 <p>No. Only the copy the app keeps is deleted. The original file on your phone is left untouched.</p>
 </details>
 
-<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>I can&#x27;t find the app on Google Play.</strong></summary>
-<p>It's still in closed testing: it can only be seen through the tester invitation link. In the meantime you can install the APK from the GitHub releases.</p>
+<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>I can&#x27;t see the &quot;Contents&quot; tab.</strong></summary>
+<p>It only appears when the PDF has its own outline. Many documents don't; in those you can use the thumbnails and your bookmarks.</p>
+</details>
+
+<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>Where are bookmarks stored?</strong></summary>
+<p>In the app's library, with each document. If you remove the document from the library, its bookmarks go with it.</p>
 </details>
 
 <details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>Can I edit, sign or annotate PDFs?</strong></summary>

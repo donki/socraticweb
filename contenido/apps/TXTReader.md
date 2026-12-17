@@ -7,7 +7,7 @@
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.txtreader (ficha pública accesible el 2026-09-25; paquete en TXTReader.csproj y Mobile/GooglePlayConsole/TXTReader/ficha.md; la pista alpha de prueba cerrada también existe según GRUPOS-VERIFICADORES.md)
   - Microsoft Store: no publicada (no hay ficha en Mobile/MicrosoftStore ni versión para Windows)
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/TXTReader/releases (última: v2026.12.13.0, APK)
+- descarga_alternativa: https://github.com/donki/TXTReader/releases (última: v2026.12.17.02, APK)
 
 ## Descripción
 
@@ -56,9 +56,12 @@ Se abre con el botón de menú de la barra superior. Tiene:
 
 ### Pantalla principal (TXT Reader)
 
-- **Seleccionar Archivo**: abre el selector de archivos del sistema, filtrado para enseñar solo ficheros de texto (y los que Android no sabe clasificar, como .gpx, .log o .ini). Los PDF, imágenes y vídeos no aparecen.
-- **Archivos Recientes**: tarjeta con los últimos 5 archivos abiertos, del más reciente al más antiguo, con su nombre y la fecha y hora en que se abrieron. Toca uno para volver a abrirlo. Si el archivo ya no existe, se quita de la lista y aparece el aviso «Archivo eliminado: El archivo ya no existe y ha sido eliminado del historial.». Si no has abierto nada aún, verás «No hay archivos recientes».
-- **Acerca de**: abre la pantalla «Acerca de».
+- **Cabecera**: logotipo, «TXT Reader» y el lema «Tus textos, solo en tu dispositivo».
+- **Botón de información (i)**: abre la pantalla «Acerca de».
+- **Archivos recientes**: los últimos 5 archivos abiertos, del más reciente al más antiguo, cada uno en su tarjeta con el nombre, el tamaño y cuándo se abrió («Hoy 10:30», «Ayer…» o la fecha). Toca uno para volver a abrirlo. Si el archivo ya no existe, se quita de la lista y aparece el aviso «Archivo eliminado: El archivo ya no existe y ha sido eliminado del historial.».
+- **Botón X de cada tarjeta (Quitar de recientes)**: quita el archivo de la lista; el fichero no se toca.
+- **Lista vacía**: si no has abierto nada aún, verás «No hay archivos recientes» y la pista «Abre un archivo de texto y aparecerá aquí».
+- **Seleccionar Archivo**: botón de abajo que abre el selector de archivos del sistema, filtrado para enseñar solo ficheros de texto (y los que Android no sabe clasificar, como .gpx, .log o .ini). Los PDF, imágenes y vídeos no aparecen.
 
 ### Lector de texto
 

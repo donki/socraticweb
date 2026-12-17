@@ -59,7 +59,7 @@
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list">
-<li>Instala la aplicación. Mientras esté en prueba cerrada, se consigue con el enlace de invitación de probadores de Google Play o con el APK de las releases de GitHub.</li>
+<li>Instala la aplicación desde Google Play o con el APK de las releases de GitHub.</li>
 <li>Ábrela. No te pedirá ningún permiso: los documentos se eligen con el selector de archivos del sistema, que solo da acceso al archivo que escojas.</li>
 <li>El idioma sigue al del teléfono (español si el teléfono está en español; en otro caso, inglés). Puedes cambiarlo en «Acerca de» › «Idioma».</li>
 <li>Si hay conexión, al arrancar comprueba si hay una versión más nueva y te lo dice.</li>
@@ -102,16 +102,30 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
+<p>Barra superior, a la derecha del nombre del documento:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li><strong>Marcador (Añadir marcador / Quitar marcador)</strong>: si la página no está marcada, pide un nombre con «Página N» ya escrito y lo guarda con <strong>Guardar</strong>. Si ya lo está, quita el marcador. El icono muestra si la página que ves tiene marcador.</li>
+<li><strong>Lista (Marcadores, o Índice y marcadores)</strong>: abre un panel sobre la página. Si el PDF trae índice, tiene dos pestañas, <strong>Índice</strong> y <strong>Marcadores</strong>, y la primera vez abre en el índice. En el índice cada entrada va sangrada según su nivel, con su página; tócala para ir allí. En los marcadores, toca uno para ir a su página, el <strong>lápiz</strong> para cambiarle el nombre y la <strong>X</strong> para quitarlo (pide confirmación). El panel se cierra con su X, tocando la zona oscura o con Atrás.</li>
+<li><strong>Compartir</strong>: envía el PDF a otra aplicación.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
 <p>Barra inferior, de izquierda a derecha:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list -->
 <ul class="wp-block-list">
+<li><strong>Miniaturas (Mostrar / Ocultar las miniaturas)</strong>: muestra u oculta una columna con las páginas en pequeño. La página actual va resaltada; toca otra para ir a ella. En tableta o en horizontal la columna va al lado de la página; en un móvil en vertical va encima y se cierra con Atrás. La aplicación recuerda si la dejaste abierta.</li>
 <li><strong>Flecha izquierda (Anterior)</strong>: página anterior.</li>
-<li><strong>Menos (Alejar)</strong>: reduce el zoom.</li>
 <li><strong>Número de página («3 / 20»)</strong>: tócalo para abrir «Ir a la página: Introduce un número entre 1 y N». Escribe el número y pulsa <strong>Ir</strong>. Si no es válido, aparece «Página no válida».</li>
-<li><strong>Más (Acercar)</strong>: aumenta el zoom, hasta 4 aumentos.</li>
 <li><strong>Flecha derecha (Siguiente)</strong>: página siguiente.</li>
+<li><strong>Menos (Alejar)</strong>, <strong>porcentaje de zoom</strong> y <strong>Más (Acercar)</strong>: cambian el zoom, hasta 4 aumentos.</li>
+<li><strong>Ajustar</strong>: cambia entre «Página completa», «Ajustar al ancho» y «Tamaño real (100 %)».</li>
+<li><strong>Lectura inmersiva</strong>: oculta las barras para leer a pantalla completa (las miniaturas también se ocultan).</li>
 <li><strong>Lupa (Buscar)</strong>: abre la barra de búsqueda. Solo aparece en Android 15 o superior.</li>
 </ul>
 <!-- /wp:list -->
@@ -213,9 +227,16 @@
 <!-- /wp:details -->
 
 <!-- wp:details {"style":{"border":{"bottom":{"color":"#e2e8f0","width":"1px"}},"spacing":{"padding":{"top":"18px","bottom":"18px"}}}} -->
-<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>No encuentro la aplicación en Google Play.</strong></summary>
+<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>No veo la pestaña «Índice».</strong></summary>
 <!-- wp:paragraph -->
-<p>Todavía está en prueba cerrada: solo se ve con el enlace de invitación de probadores. Mientras tanto puedes instalar el APK desde las releases de GitHub.</p>
+<p>Solo aparece si el PDF trae su propio índice. Muchos documentos no lo tienen; en ellos puedes usar las miniaturas y tus marcadores.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details {"style":{"border":{"bottom":{"color":"#e2e8f0","width":"1px"}},"spacing":{"padding":{"top":"18px","bottom":"18px"}}}} -->
+<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>¿Dónde se guardan los marcadores?</strong></summary>
+<!-- wp:paragraph -->
+<p>En la biblioteca de la aplicación, con cada documento. Si quitas el documento de la biblioteca, sus marcadores se van con él.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 

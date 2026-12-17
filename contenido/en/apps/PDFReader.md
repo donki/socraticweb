@@ -4,16 +4,16 @@
 - lema: Read your PDFs with no ads and no accounts: everything stays on your device.
 - github: https://github.com/donki/PDFReader
 - tiendas:
-  - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.pdfreader (solo en la pista alpha de prueba cerrada, sin producción, según D:\sOCProjects\02-PENDIENTE-PDFReader.md; la ficha pública devolvía «No se ha encontrado» el 2026-09-25, así que el enlace aún no sirve al público)
+  - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.pdfreader (en producción; ficha actualizada el 2026-12-17 con marcadores, índice y miniaturas; Mobile/GooglePlayConsole/PDFReader/ficha.md)
   - Microsoft Store: no aplica (solo Android).
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/PDFReader/releases (última: v2026.12.13.00, APK)
+- descarga_alternativa: https://github.com/donki/PDFReader/releases (última: v2026.12.17.02, APK)
 
 ## Description
 
 PDF Reader is a simple, private PDF reader for Android. It opens your documents, lets you swipe through pages, pinch to zoom and jump to any page you want, and it remembers where you left off in each one.
 
-Every PDF you open is saved to a library of recent documents, along with its page count, its size and when you last read it. Tap it again and it opens on the last page you viewed. On Android 15 or later you can also search for text inside the document and open password-protected PDFs.
+Every PDF you open is saved to a library of recent documents, along with its page count, its size and when you last read it. Tap it again and it opens on the last page you viewed. To find your way around long documents you have page thumbnails in a side panel, the PDF's own outline when it has one, and your named bookmarks. On Android 15 or later you can also search for text inside the document and open password-protected PDFs.
 
 It has no ads, needs no account and doesn't ask for any storage permission: you pick files with the system file picker or open them from any app with "Open with".
 
@@ -24,6 +24,9 @@ It has no ads, needs no account and doesn't ask for any storage permission: you 
 - Turn pages by swiping or with the previous and next buttons.
 - Zoom by pinching, double-tapping or using the buttons, up to 4x, with sharp text.
 - Jump straight to a specific page.
+- Page thumbnails in a side panel you can show or hide.
+- The document's outline, when the PDF has one: each chapter and section takes you to its page.
+- Named bookmarks: save the page you are reading, rename it or remove it.
 - Text search inside the document (Android 15 or later).
 - Opens password-protected PDFs (Android 15 or later); the password is never saved.
 - Opens PDFs from other apps with "Open with".
@@ -33,7 +36,7 @@ It has no ads, needs no account and doesn't ask for any storage permission: you 
 
 ### Getting started
 
-1. Install the app. While it's in closed testing, you can get it through the Google Play tester invitation link or with the APK from the GitHub releases.
+1. Install the app from Google Play or with the APK from the GitHub releases.
 2. Open it. It won't ask for any permission: documents are chosen with the system file picker, which only gives access to the file you pick.
 3. The language follows your phone's (Spanish if your phone is in Spanish; otherwise, English). You can change it in "About" › "Language".
 4. If you're online, it checks for a newer version at startup and lets you know.
@@ -57,12 +60,19 @@ You can also open a PDF from a file manager, your email or your browser with "Op
 
 ### Reader
 
+Top bar, to the right of the document name:
+- **Bookmark (Add bookmark / Remove bookmark)**: if the page isn't bookmarked, it asks for a name with "Page N" already filled in and saves it with **Save**. If it is, it removes the bookmark. The icon shows whether the page you're looking at has a bookmark.
+- **List (Bookmarks, or Contents and bookmarks)**: opens a panel over the page. If the PDF has an outline, it has two tabs, **Contents** and **Bookmarks**, and the first time it opens on the contents. In the contents each entry is indented by level, with its page; tap it to go there. In the bookmarks, tap one to go to its page, the **pencil** to rename it and the **X** to remove it (it asks for confirmation). Close the panel with its X, by tapping the dark area or with Back.
+- **Share**: sends the PDF to another app.
+
 Bottom bar, from left to right:
+- **Thumbnails (Show / Hide thumbnails)**: shows or hides a column with small versions of the pages. The current page is highlighted; tap another to go to it. On a tablet or in landscape the column sits beside the page; on a phone in portrait it goes over the page and Back closes it. The app remembers whether you left it open.
 - **Left arrow (Previous)**: previous page.
-- **Minus (Zoom out)**: zooms out.
 - **Page number ("3 / 20")**: tap it to open "Go to page: Enter a number between 1 and N". Type the number and tap **Go**. If it isn't valid, you'll see "Invalid page".
-- **Plus (Zoom in)**: zooms in, up to 4x.
 - **Right arrow (Next)**: next page.
+- **Minus (Zoom out)**, **zoom percentage** and **Plus (Zoom in)**: change the zoom, up to 4x.
+- **Fit**: switches between "Whole page", "Fit to width" and "Actual size (100%)".
+- **Immersive reading**: hides the bars to read full screen (the thumbnails are hidden too).
 - **Magnifying glass (Search)**: opens the search bar. It only appears on Android 15 or later.
 
 Gestures on the page:
@@ -109,8 +119,11 @@ If you clear the app's data, the internal copy is lost and the entry is removed 
 **If I remove a document from the library, is my PDF deleted?**
 No. Only the copy the app keeps is deleted. The original file on your phone is left untouched.
 
-**I can't find the app on Google Play.**
-It's still in closed testing: it can only be seen through the tester invitation link. In the meantime you can install the APK from the GitHub releases.
+**I can't see the "Contents" tab.**
+It only appears when the PDF has its own outline. Many documents don't; in those you can use the thumbnails and your bookmarks.
+
+**Where are bookmarks stored?**
+In the app's library, with each document. If you remove the document from the library, its bookmarks go with it.
 
 **Can I edit, sign or annotate PDFs?**
 No. PDF Reader is just a reader; those tools were tried out for a couple of days in September 2026 and then removed.

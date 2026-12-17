@@ -4,16 +4,16 @@
 - lema: Lee tus PDF sin anuncios ni cuentas: todo se queda en tu dispositivo.
 - github: https://github.com/donki/PDFReader
 - tiendas:
-  - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.pdfreader (solo en la pista alpha de prueba cerrada, sin producción, según D:\sOCProjects\02-PENDIENTE-PDFReader.md; la ficha pública devolvía «No se ha encontrado» el 2026-09-25, así que el enlace aún no sirve al público)
+  - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.pdfreader (en producción; ficha actualizada el 2026-12-17 con marcadores, índice y miniaturas; Mobile/GooglePlayConsole/PDFReader/ficha.md)
   - Microsoft Store: no aplica (solo Android).
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/PDFReader/releases (última: v2026.12.13.00, APK)
+- descarga_alternativa: https://github.com/donki/PDFReader/releases (última: v2026.12.17.02, APK)
 
 ## Descripción
 
 PDF Reader es un lector de PDF sencillo y privado para Android. Abre tus documentos, te deja pasar páginas con el dedo, acercar con los dedos y saltar a la página que quieras, y recuerda por dónde ibas en cada uno.
 
-Cada PDF que abres se guarda en una biblioteca de documentos recientes, con su número de páginas, su tamaño y cuándo lo leíste por última vez. Al volver a tocarlo, se abre por la última página que viste. En Android 15 o superior también puedes buscar texto dentro del documento y abrir PDF protegidos con contraseña.
+Cada PDF que abres se guarda en una biblioteca de documentos recientes, con su número de páginas, su tamaño y cuándo lo leíste por última vez. Al volver a tocarlo, se abre por la última página que viste. Para moverte por documentos largos tienes miniaturas de las páginas en un panel lateral, el índice del propio PDF cuando lo trae y tus marcadores con nombre. En Android 15 o superior también puedes buscar texto dentro del documento y abrir PDF protegidos con contraseña.
 
 No tiene anuncios, no pide cuenta y no necesita ningún permiso de almacenamiento: eliges los archivos con el selector del sistema o los abres desde cualquier aplicación con «Abrir con».
 
@@ -24,6 +24,9 @@ No tiene anuncios, no pide cuenta y no necesita ningún permiso de almacenamient
 - Pasa de página con el dedo o con los botones de anterior y siguiente.
 - Zoom con pellizco, con doble toque y con botones, hasta 4 aumentos, con el texto nítido.
 - Ir directamente a una página concreta.
+- Miniaturas de las páginas en un panel lateral que se muestra y se oculta.
+- Índice del documento, si el PDF lo trae: cada capítulo y sección lleva a su página.
+- Marcadores con nombre: guarda la página que lees, cámbiale el nombre o quítala.
 - Búsqueda de texto dentro del documento (Android 15 o superior).
 - Abre PDF protegidos con contraseña (Android 15 o superior); la contraseña no se guarda.
 - Abre PDF desde otras aplicaciones con «Abrir con».
@@ -33,7 +36,7 @@ No tiene anuncios, no pide cuenta y no necesita ningún permiso de almacenamient
 
 ### Primera puesta en marcha
 
-1. Instala la aplicación. Mientras esté en prueba cerrada, se consigue con el enlace de invitación de probadores de Google Play o con el APK de las releases de GitHub.
+1. Instala la aplicación desde Google Play o con el APK de las releases de GitHub.
 2. Ábrela. No te pedirá ningún permiso: los documentos se eligen con el selector de archivos del sistema, que solo da acceso al archivo que escojas.
 3. El idioma sigue al del teléfono (español si el teléfono está en español; en otro caso, inglés). Puedes cambiarlo en «Acerca de» › «Idioma».
 4. Si hay conexión, al arrancar comprueba si hay una versión más nueva y te lo dice.
@@ -57,12 +60,19 @@ También puedes abrir un PDF desde un gestor de archivos, el correo o el navegad
 
 ### Lector
 
+Barra superior, a la derecha del nombre del documento:
+- **Marcador (Añadir marcador / Quitar marcador)**: si la página no está marcada, pide un nombre con «Página N» ya escrito y lo guarda con **Guardar**. Si ya lo está, quita el marcador. El icono muestra si la página que ves tiene marcador.
+- **Lista (Marcadores, o Índice y marcadores)**: abre un panel sobre la página. Si el PDF trae índice, tiene dos pestañas, **Índice** y **Marcadores**, y la primera vez abre en el índice. En el índice cada entrada va sangrada según su nivel, con su página; tócala para ir allí. En los marcadores, toca uno para ir a su página, el **lápiz** para cambiarle el nombre y la **X** para quitarlo (pide confirmación). El panel se cierra con su X, tocando la zona oscura o con Atrás.
+- **Compartir**: envía el PDF a otra aplicación.
+
 Barra inferior, de izquierda a derecha:
+- **Miniaturas (Mostrar / Ocultar las miniaturas)**: muestra u oculta una columna con las páginas en pequeño. La página actual va resaltada; toca otra para ir a ella. En tableta o en horizontal la columna va al lado de la página; en un móvil en vertical va encima y se cierra con Atrás. La aplicación recuerda si la dejaste abierta.
 - **Flecha izquierda (Anterior)**: página anterior.
-- **Menos (Alejar)**: reduce el zoom.
 - **Número de página («3 / 20»)**: tócalo para abrir «Ir a la página: Introduce un número entre 1 y N». Escribe el número y pulsa **Ir**. Si no es válido, aparece «Página no válida».
-- **Más (Acercar)**: aumenta el zoom, hasta 4 aumentos.
 - **Flecha derecha (Siguiente)**: página siguiente.
+- **Menos (Alejar)**, **porcentaje de zoom** y **Más (Acercar)**: cambian el zoom, hasta 4 aumentos.
+- **Ajustar**: cambia entre «Página completa», «Ajustar al ancho» y «Tamaño real (100 %)».
+- **Lectura inmersiva**: oculta las barras para leer a pantalla completa (las miniaturas también se ocultan).
 - **Lupa (Buscar)**: abre la barra de búsqueda. Solo aparece en Android 15 o superior.
 
 Gestos sobre la página:
@@ -109,8 +119,11 @@ Si borras los datos de la aplicación, la copia interna se pierde y la entrada s
 **Si quito un documento de la biblioteca, ¿se borra mi PDF?**
 No. Solo se borra la copia que guarda la aplicación. El archivo original de tu teléfono no se toca.
 
-**No encuentro la aplicación en Google Play.**
-Todavía está en prueba cerrada: solo se ve con el enlace de invitación de probadores. Mientras tanto puedes instalar el APK desde las releases de GitHub.
+**No veo la pestaña «Índice».**
+Solo aparece si el PDF trae su propio índice. Muchos documentos no lo tienen; en ellos puedes usar las miniaturas y tus marcadores.
+
+**¿Dónde se guardan los marcadores?**
+En la biblioteca de la aplicación, con cada documento. Si quitas el documento de la biblioteca, sus marcadores se van con él.
 
 **¿Puedo editar, firmar o anotar PDF?**
 No. PDF Reader es solo un lector; esas herramientas se probaron un par de días en septiembre de 2026 y se retiraron.

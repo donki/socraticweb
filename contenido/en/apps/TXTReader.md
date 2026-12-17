@@ -7,7 +7,7 @@
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.txtreader (ficha pública accesible el 2026-09-25; paquete en TXTReader.csproj y Mobile/GooglePlayConsole/TXTReader/ficha.md; la pista alpha de prueba cerrada también existe según GRUPOS-VERIFICADORES.md)
   - Microsoft Store: no publicada (no hay ficha en Mobile/MicrosoftStore ni versión para Windows)
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/TXTReader/releases (última: v2026.12.13.0, APK)
+- descarga_alternativa: https://github.com/donki/TXTReader/releases (última: v2026.12.17.02, APK)
 
 ## Description
 
@@ -56,9 +56,12 @@ It opens with the menu button in the top bar. It has:
 
 ### Main screen (TXT Reader)
 
-- **Select File**: opens the system file picker, filtered to show only text files (and the ones Android can't classify, such as .gpx, .log or .ini). PDFs, images and videos don't show up.
-- **Recent Files**: a card with the last 5 files you opened, newest first, with their name and the date and time you opened them. Tap one to open it again. If the file no longer exists, it's removed from the list and you'll see the notice "File deleted: The file no longer exists and has been removed from history.". If you haven't opened anything yet, you'll see "No recent files".
-- **About**: opens the "About" screen.
+- **Header**: logo, "TXT Reader" and the tagline "Your texts, only on your device".
+- **Info button (i)**: opens the "About" screen.
+- **Recent files**: the last 5 files you opened, newest first, each in its own card with the name, the size and when it was opened ("Today 10:30", "Yesterday…" or the date). Tap one to open it again. If the file no longer exists, it's removed from the list and you'll see the notice "File deleted: The file no longer exists and has been removed from history.".
+- **X button on each card (Remove from recent files)**: removes the file from the list; the file itself is left untouched.
+- **Empty list**: if you haven't opened anything yet, you'll see "No recent files" and the hint "Open a text file and it will appear here".
+- **Select File**: bottom button that opens the system file picker, filtered to show only text files (and the ones Android can't classify, such as .gpx, .log or .ini). PDFs, images and videos don't show up.
 
 ### Text reader
 

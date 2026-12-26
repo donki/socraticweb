@@ -6,7 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.hiker — solo en la pista de prueba cerrada (alpha 2026091202 publicada; la 2026091902 sigue en borrador), sin producción; la página pública de Play aún no existe (devuelve 404 a 2026-09-25) (fuente: D:\sOCProjects\05-PENDIENTE-Hiker.md; paquete en Hiker.csproj y GooglePlayConsole\Hiker\ficha.md)
   - Microsoft Store: no publicada (solo Android; no hay ficha ni ID de Store en el proyecto)
-- descarga_alternativa: https://github.com/donki/Hiker/releases (última: v2026.12.13.00, APK)
+- descarga_alternativa: https://github.com/donki/Hiker/releases (última: v2026.12.26.00, APK)
 
 ## Descripción
 Hiker es tu compañero de senderismo: graba la ruta que recorres sobre un mapa a pantalla completa, la guarda en tu móvil y te ayuda a seguirla la próxima vez, diciéndote cuánto te queda y avisándote si te sales del camino.
@@ -23,6 +23,7 @@ De cada ruta tienes una ficha con distancia, desniveles, altitudes, tiempos, vel
 - Seguimiento de una ruta guardada: distancia al trazado, lo que queda y aviso en rojo si te alejas más de 50 m.
 - Modo Rumbo: el mapa gira con la brújula para que lo que tienes delante quede arriba.
 - Ficha de cada ruta con distancia, desnivel positivo y negativo, altitudes, duración, tiempo en movimiento, ritmo, velocidades y perfil de desnivel.
+- Cambio de nombre de las rutas guardadas.
 - Importación de rutas en formato GPX.
 - En castellano e inglés, con modo claro y oscuro.
 
@@ -57,6 +58,7 @@ De cada ruta tienes una ficha con distancia, desniveles, altitudes, tiempos, vel
 - **Cabecera de estado**: un icono con el estado (parado, grabando) y tu posición: «Lat · Lon · ±precisión en metros · velocidad en km/h».
 - **Mapa**: se mueve y se amplía con los dedos; tu posición aparece como un punto y la ruta grabada o cargada como una línea.
 - **Botón de ubicación**: vuelve a centrar el mapa en tu posición actual.
+- **Seguir** y **Rumbo**: dos botones pequeños a la izquierda, los mismos que en el menú lateral. En índigo están encendidos y en gris, apagados.
 - **Botón de grabar** (rojo): empieza a grabar. Mientras graba aparece la barra **Grabando la ruta** con el tiempo, la distancia y los puntos registrados, y el botón **Parar**.
 - **Al parar**:
   1. «Ruta grabada. Se han grabado N puntos (X km). ¿Quieres guardarla?»: **Guardar** o **Descartar** (descartar la borra del mapa).
@@ -67,9 +69,10 @@ De cada ruta tienes una ficha con distancia, desniveles, altitudes, tiempos, vel
 - **Grabación interrumpida**: si Android cerró la aplicación mientras grababas, al volver a abrirla aparece «Quedó una grabación sin guardar con N puntos. ¿La recuperas?»: **Recuperar** o **Descartar**.
 
 ### Pantalla Rutas (Rutas Guardadas)
-- Cada ruta muestra su nombre, **Distancia** en km y **Fecha**, con tres botones:
+- Cada ruta muestra su nombre, **Distancia** en km y **Fecha**, con cuatro botones:
   - **Información**: abre la ficha de la ruta.
   - **Ubicación**: la dibuja en el mapa y empieza a seguirla.
+  - **Lápiz**: cambia el nombre de la ruta, sin tocar el recorrido ni la fecha.
   - **Papelera**: la borra tras preguntar «¿Eliminar la ruta “nombre”?».
 - **Cargar GPX** (icono de carpeta): elige un fichero .gpx del móvil y lo importa como ruta («Ruta “nombre” importada.»). Si el fichero no tiene puntos, avisa.
 - **Actualizar** (icono de flechas): vuelve a leer la lista.

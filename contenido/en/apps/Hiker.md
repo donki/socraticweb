@@ -6,7 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.hiker — solo en la pista de prueba cerrada (alpha 2026091202 publicada; la 2026091902 sigue en borrador), sin producción; la página pública de Play aún no existe (devuelve 404 a 2026-09-25) (fuente: D:\sOCProjects\05-PENDIENTE-Hiker.md; paquete en Hiker.csproj y GooglePlayConsole\Hiker\ficha.md)
   - Microsoft Store: no publicada (solo Android; no hay ficha ni ID de Store en el proyecto)
-- descarga_alternativa: https://github.com/donki/Hiker/releases (última: v2026.12.13.00, APK)
+- descarga_alternativa: https://github.com/donki/Hiker/releases (última: v2026.12.26.00, APK)
 ## Description
 Hiker is your hiking companion: it records the route you walk on a full-screen map, saves it on your phone and helps you follow it next time, telling you how much is left and warning you if you stray from the trail.
 
@@ -22,6 +22,7 @@ For each route you get a detail sheet with distance, elevation gain and loss, al
 - Following a saved route: distance to the track, what's left, and a red warning if you get more than 50 m away.
 - Heading mode: the map rotates with the compass so that what's in front of you is at the top.
 - Detail sheet for each route with distance, elevation gain and loss, altitudes, duration, moving time, pace, speeds and elevation profile.
+- Renaming saved routes.
 - Importing routes in GPX format.
 - In Spanish and English, with light and dark mode.
 
@@ -56,6 +57,7 @@ For each route you get a detail sheet with distance, elevation gain and loss, al
 - **Status header**: an icon with the status (stopped, recording) and your position: "Lat · Lon · ±accuracy in meters · speed in km/h".
 - **Map**: move and zoom it with your fingers; your position appears as a dot and the recorded or loaded route as a line.
 - **Location button**: re-centers the map on your current position.
+- **Follow** and **Heading**: two small buttons on the left, the same ones as in the side menu. They're on when indigo and off when gray.
 - **Record button** (red): starts recording. While recording, the **Recording the route** bar appears with the time, distance and points logged, and the **Stop** button.
 - **When you stop**:
   1. "Route recorded. N points recorded (X km). Do you want to save it?": **Save** or **Discard** (discarding removes it from the map).
@@ -66,9 +68,10 @@ For each route you get a detail sheet with distance, elevation gain and loss, al
 - **Interrupted recording**: if Android closed the app while you were recording, when you open it again you'll see "An unsaved recording with N points was left behind. Do you want to recover it?": **Recover** or **Discard**.
 
 ### Routes screen (Saved Routes)
-- Each route shows its name, **Distance** in km and **Date**, with three buttons:
+- Each route shows its name, **Distance** in km and **Date**, with four buttons:
   - **Information**: opens the route's detail sheet.
   - **Location**: draws it on the map and starts following it.
+  - **Pencil**: renames the route, without touching the track or the date.
   - **Trash**: deletes it after asking "Delete the route “name”?".
 - **Load GPX** (folder icon): choose a .gpx file on your phone and it's imported as a route ("Route “name” imported."). If the file has no points, it lets you know.
 - **Refresh** (arrows icon): reloads the list.

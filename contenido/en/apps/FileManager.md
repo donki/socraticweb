@@ -7,7 +7,7 @@
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.filemanager (ficha pública accesible el 2026-09-25 con el título «File Manager: sin anuncios»; D:\sOCProjects\11-PENDIENTE-FileManager.md y Mobile/GooglePlayConsole/FileManager/ficha.md)
   - Microsoft Store: no publicada (no hay ficha en Mobile/MicrosoftStore ni versión para Windows)
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/FileManager/releases (última: v2026.12.13.00, APK)
+- descarga_alternativa: https://github.com/donki/FileManager/releases (última: v2026.12.26.00, APK)
 
 ## Description
 
@@ -27,6 +27,8 @@ It has no ads, no purchases and no account. Everything happens on your device: t
 - Search by name in the current folder and its subfolders.
 - Filter by type and sort by name, date or size.
 - Opens each file with the right app (including installing APKs) and shares it with any app.
+- Extracts ZIP (password-protected too), 7z, TAR, GZ, BZ2, XZ and ZST, and compresses to ZIP, TAR.GZ or TAR.
+- Shares files as they are or all together in one ZIP.
 - Show or hide hidden files; optional confirmation before deleting.
 - Light and dark mode; in Spanish and English.
 
@@ -66,9 +68,12 @@ Top bar:
 
 List:
 - Each row shows the type icon, the name and, below it, the date and size (or the number of items if it's a folder).
-- **Tap**: opens the folder or opens the file with the associated app. An APK opens the Android installer.
+- **Tap**: opens the folder or opens the file with the associated app. An APK opens the Android installer. An archive lets you choose: **In a new folder**, **Here, in this folder** or open it with another app.
 - **Long press**: enters selection mode with that item marked.
 - **Three dots on each row**: menu with **Select**, **Open**, **Share** (files only), **Copy**, **Move**, **Rename**, **Details** and **Delete**.
+  - **Compress**: creates a ZIP, TAR.GZ or TAR with what you've chosen; it also works with several marked items.
+  - **Extract** (on archives): with progress and a cancel button. Nothing is replaced: if the name already exists, another one is created. It doesn't open RAR.
+  - **Share**: asks whether to send the files as they are or everything in one ZIP.
   - **Rename**: asks for a "New name" with **Save** and **Cancel**.
   - **Details**: Name, Path, Type, Size (or Contents for folders) and Modified.
   - **Delete**: asks for confirmation if it's turned on in Settings. Deleting a folder deletes all its contents and can't be undone.

@@ -7,7 +7,7 @@
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.filemanager (ficha pública accesible el 2026-09-25 con el título «File Manager: sin anuncios»; D:\sOCProjects\11-PENDIENTE-FileManager.md y Mobile/GooglePlayConsole/FileManager/ficha.md)
   - Microsoft Store: no publicada (no hay ficha en Mobile/MicrosoftStore ni versión para Windows)
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/FileManager/releases (última: v2026.12.13.00, APK)
+- descarga_alternativa: https://github.com/donki/FileManager/releases (última: v2026.12.26.00, APK)
 
 ## Descripción
 
@@ -27,6 +27,8 @@ No tiene anuncios, ni compras, ni cuenta. Todo ocurre en tu dispositivo: la apli
 - Búsqueda por nombre en la carpeta actual y sus subcarpetas.
 - Filtro por tipo y ordenación por nombre, fecha o tamaño.
 - Abre cada archivo con la app adecuada (incluida la instalación de APK) y compártelo con cualquier app.
+- Descomprime ZIP (también con contraseña), 7z, TAR, GZ, BZ2, XZ y ZST, y comprime en ZIP, TAR.GZ o TAR.
+- Comparte los archivos tal cual o todos juntos en un ZIP.
 - Muestra u oculta los archivos ocultos; confirmación opcional antes de borrar.
 - Modo claro y oscuro; en español e inglés.
 
@@ -66,9 +68,12 @@ Barra superior:
 
 Lista:
 - Cada fila muestra el icono del tipo, el nombre y, debajo, la fecha y el tamaño (o el número de elementos si es carpeta).
-- **Toque**: entra en la carpeta o abre el archivo con la aplicación asociada. Un APK abre el instalador de Android.
+- **Toque**: entra en la carpeta o abre el archivo con la aplicación asociada. Un APK abre el instalador de Android. Un comprimido te deja elegir: **En una carpeta nueva**, **Aquí, en esta carpeta** o abrirlo con otra aplicación.
 - **Pulsación larga**: entra en el modo de selección con ese elemento marcado.
 - **Tres puntos de cada fila**: menú con **Seleccionar**, **Abrir**, **Compartir** (solo archivos), **Copiar**, **Mover**, **Renombrar**, **Detalles** y **Eliminar**.
+  - **Comprimir**: crea un ZIP, un TAR.GZ o un TAR con lo elegido; también sirve para varios elementos marcados.
+  - **Descomprimir** (en los comprimidos): con progreso y botón de cancelar. Nada se sustituye: si el nombre ya existe, se crea otro. No abre RAR.
+  - **Compartir**: pregunta si se mandan los archivos tal cual o todo en un ZIP.
   - **Renombrar**: pide «Nuevo nombre» con **Guardar** y **Cancelar**.
   - **Detalles**: Nombre, Ruta, Tipo, Tamaño (o Contenido en carpetas) y Modificado.
   - **Eliminar**: pide confirmación si está activada en Configuración. Borrar una carpeta borra todo su contenido y no se puede deshacer.

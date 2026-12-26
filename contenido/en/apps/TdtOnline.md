@@ -4,9 +4,9 @@
 - lema: Spanish free-to-air TV channels live, on your phone, tablet and TV.
 - github: https://github.com/donki/TdtOnline
 - tiendas:
-  - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.tdtonline — solo en la pista de prueba cerrada (alpha, versión 2026091301 publicada y 2026091302 en borrador); la página pública da 404 hasta que pase a producción, lo que exige antes 12 probadores durante 14 días (fuentes: D:\sOCProjects\07-PENDIENTE-TdtOnline.md, README.md; comprobado el 2026-09-25 que la URL pública devuelve 404). En Play figura como «TDT Online: TV en directo» (Mobile\GooglePlayConsole\TdtOnline\ficha.md).
+  - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.tdtonline (ficha pública accesible el 2026-12-26)
   - Microsoft Store: no aplica (solo Android).
-- descarga_alternativa: https://github.com/donki/TdtOnline/releases (APK; última: v2026.12.13.0)
+- descarga_alternativa: https://github.com/donki/TdtOnline/releases (APK; última: v2026.12.26.6)
 
 ## Description
 
@@ -26,6 +26,10 @@ On the TV you can use it comfortably with the remote's D-pad, and on the phone w
 - The show on air on the player screen, with its time slot and description.
 - "Last watched" to pick up what you were watching.
 - If a stream fails, it automatically tries the channel's next available address.
+- Channels from around the world and a language filter, for both TV and radio.
+- Radio stations that keep playing in the background, with the screen off and in Android Auto.
+- On the TV, the live broadcast on the channel buttons themselves: on none, on the one you're on or on all of them.
+- Show reminders, sleep timer, picture in picture, voice search and a favorites widget.
 - Your own channel lists (JSON or M3U/M3U8) in addition to the default list.
 - Same interface on phone, tablet and Android TV; Spanish and English.
 
@@ -34,7 +38,7 @@ On the TV you can use it comfortably with the remote's D-pad, and on the phone w
 ### Getting started
 
 1. Install the app on your phone, tablet or Android TV (on the TV it shows up in the launcher with its own banner).
-2. Open it: it doesn't ask for permissions, an account or any setup. It only needs an internet connection. On startup it downloads the channel list ("Loading channels…") and keeps a copy in case there's no network another day.
+2. Open it: it doesn't ask for permissions, an account or any setup (notification permission is only requested the first time you set a reminder in the TV guide). It only needs an internet connection. On startup it downloads the channel list ("Loading channels…") and keeps a copy in case there's no network another day.
 3. Tap a channel (or select it with the D-pad and press OK) to watch it.
 
 ### Everyday use
@@ -48,17 +52,23 @@ Choose a category in the top row, tap a channel and it opens full screen. Go bac
 - **Search channel…**: filters all channels by name. With the remote, the keyboard's "Search" key closes it and moves the focus to the results. If nothing matches: "No channel matches …".
 - **Categories**: **Favorites** (always visible; when empty, it explains how to fill it), **All** and one for each category in the list.
 - **Channel grid**: logo, name, current show and favorite star. Tapping opens the channel; tapping the star or holding down the channel adds it to or removes it from favorites ("Added to favorites" / "Removed from favorites").
+- **Filter** (funnel): choose TV or radio and the language of the channels; the chosen one has a ✓ mark.
+- **Radio**: opens the stations, with their own favorites.
+- **Channel number**: type it with the digits on the remote; it's the one shown on its card.
 - Remote keys on Android TV: **Info** opens "About"; the **red button** opens the TV guide; **Menu** or **Refresh** downloads the list and the guide again.
 
 ### Player
 
 - Full screen with the channel name, a **favorite** button and **Now: <show>** with its time slot and description.
+- **▲** and **▼** (or CH+ and CH-) change channel when the controls are hidden; OK, **◄** and **►** show them.
+- **Sleep timer** (clock): turns the TV or the radio off after 15, 30, 60 or 90 minutes.
+- **Picture in picture**: keeps the channel in a small window while you use another app, on devices that support it.
 - **Yellow button** on the remote: adds the channel to or removes it from favorites.
 - If the main stream fails, "Trying another stream…" appears and the next one is tried; if none works, "This channel cannot be played right now".
 
 ### TV guide
 
-One row per channel (favorites first) with the show currently on, its progress bar marked **Now**, and the ones that follow. The time is shown at the top. With the D-pad you move down channel by channel and across each row; OK on the channel or on a show opens the channel. While it's getting ready, "Loading the programme guide…"; if there's no data, "No programme guide available right now".
+One row per channel (favorites first) with the show currently on, its progress bar marked **Now**, and the ones that follow. The time is shown at the top. With the D-pad you move down channel by channel and across each row; OK on the channel or on a show opens the channel. Press and hold a show that hasn't started yet to get a reminder when it does; do it again to remove the reminder. While it's getting ready, "Loading the programme guide…"; if there's no data, "No programme guide available right now".
 
 ### Settings
 
@@ -67,6 +77,8 @@ One row per channel (favorites first) with the show currently on, its progress b
 - Address field (**https://…/list.m3u8**) and **+** button: adds a list ("List added"). It warns you if the address isn't valid or if the list is already there.
 - **↻**: downloads the lists again right now.
 - **↶**: restores the default list ("Default list restored").
+- **Channel buttons** (TV only): **No preview: only the logo**, **Preview the channel you are on** (default) or **Preview all channels**. The broadcast is muted and uses more data, especially with all channels.
+- **Start with the last channel watched**: opening the app goes straight to that channel, like a TV when it's switched on.
 - **Close**: goes back to the main screen.
 
 ### About

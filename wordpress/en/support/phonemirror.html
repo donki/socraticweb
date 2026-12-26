@@ -36,7 +36,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:list -->
-<ul class="wp-block-list"><li><a href="#installation">Installation</a></li><li><a href="#setting-up-your-phone-just-once">Setting up your phone (just once)</a></li><li><a href="#getting-started-and-everyday-use">Getting started and everyday use</a></li><li><a href="#main-window-top-bar">Main window: top bar</a></li><li><a href="#center-area">Center area</a></li><li><a href="#bottom-bar">Bottom bar</a></li><li><a href="#using-the-mouse-and-keyboard">Using the mouse and keyboard</a></li><li><a href="#connect-over-wi-fi-window">Connect over Wi-Fi window</a></li><li><a href="#system-tray">System tray</a></li><li><a href="#multiple-windows-and-multiple-phones">Multiple windows and multiple phones</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul>
+<ul class="wp-block-list"><li><a href="#installation">Installation</a></li><li><a href="#setting-up-your-phone-just-once">Setting up your phone (just once)</a></li><li><a href="#getting-started-and-everyday-use">Getting started and everyday use</a></li><li><a href="#main-window-top-bar">Main window: top bar</a></li><li><a href="#center-area">Center area</a></li><li><a href="#bottom-bar">Bottom bar</a></li><li><a href="#using-the-mouse-and-keyboard">Using the mouse and keyboard</a></li><li><a href="#connect-over-wi-fi-window">Connect over Wi-Fi window</a></li><li><a href="#web-access">Web access</a></li><li><a href="#system-tray">System tray</a></li><li><a href="#multiple-windows-and-multiple-phones">Multiple windows and multiple phones</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul>
 <!-- /wp:list -->
 </div>
 <!-- /wp:group -->
@@ -255,6 +255,32 @@
 </ul>
 </li>
 <li>Another way: with the phone plugged in by cable once, run "adb tcpip 5555" and it will accept connections to its IP until it restarts.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"web-access","style":{"typography":{"fontWeight":"700","lineHeight":"1.25"},"color":{"text":"#0f172a"},"spacing":{"margin":{"top":"var:preset|spacing|40"}}},"fontSize":"medium"} -->
+<h3 id="web-access" class="wp-block-heading has-medium-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--40);font-weight:700;line-height:1.25">Web access</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The globe button ("Web access") lets you see and control the phone from a browser on another PC, a tablet or another phone on the same network. It is off by default.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list">
+<li>With the phone connected, click the globe and turn on <strong>Allow web access</strong>.</li>
+<li>Use the user and password already set (the password is different on each PC) or change them, and click <strong>Save and apply</strong>.</li>
+<li>On the other device, open the address shown in the window and sign in with that user and password.</li>
+</ol>
+<!-- /wp:list -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li>The first time, the browser warns that it does not know the certificate: it is the one your PC made to encrypt the connection. Choose to continue.</li>
+<li>From the browser you can tap, swipe, use the wheel and keyboard, type text, rotate, change the volume and use back, home, recent apps and notifications.</li>
+<li>It shows the phone of that window, which can be minimized but has to stay connected.</li>
+<li>It only answers your local network, and five wrong passwords in a row lock that address out for a minute.</li>
+<li>If the page doesn't load, allow sOC Phone Mirror in Windows Firewall.</li>
 </ul>
 <!-- /wp:list -->
 

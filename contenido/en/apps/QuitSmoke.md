@@ -6,7 +6,7 @@
 - tiendas:
   - Google Play (prueba cerrada): https://play.google.com/store/apps/details?id=com.socratic.quitsmoke — solo en la pista de prueba cerrada, sin producción; la página pública de Play aún no existe (devuelve 404 a 2026-09-25) (fuente: D:\sOCProjects\03-PENDIENTE-QuitSmoke.md; paquete en QuitSmoke.csproj y GooglePlayConsole\QuitSmoke\ficha.md)
   - Microsoft Store: no publicada (solo Android; no hay ficha ni ID de Store en el proyecto)
-- descarga_alternativa: https://github.com/donki/QuitSmoke/releases
+- descarga_alternativa: https://github.com/donki/QuitSmoke/releases (última: v2026.10.24.0, APK)
 
 ## Description
 QuitSmoke helps you smoke less gradually and realistically, at your own pace. Instead of asking you to quit cold turkey, it sets a maximum number of cigarettes per day and spreads that maximum across your waking hours, so you always know how many you have left and when the next one is due.

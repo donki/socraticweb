@@ -6,7 +6,7 @@
 - tiendas:
   - Microsoft Store (publicada): https://apps.microsoft.com/detail/9N0S24Z4DLS1 (Josep, 2026-09-29: «En Microsoft Store», 240 mercados, gratis; ficha pública comprobada)
   - Google Play: no aplica (solo Windows).
-- descarga_alternativa: https://github.com/donki/PhoneMirror/releases (última: v2026.9.21.0; ejecutable y paquete MSIX)
+- descarga_alternativa: https://github.com/donki/PhoneMirror/releases (última: v2026.12.26.0; ejecutable y paquete MSIX)
 
 ## Description
 
@@ -28,6 +28,7 @@ Everything goes through the cable (or your local network) between the PC and the
 - Wi-Fi connection, including pairing with a code on Android 11 or later.
 - Lives in the system tray, can start with Windows and open on its own when you plug in a phone.
 - One window per phone if you have several connected.
+- Optional web access: see and control the phone from a browser on another device on your network, with a user, a password and an encrypted connection. Off by default.
 
 ## User guide (support)
 
@@ -122,6 +123,20 @@ From left to right:
   - Pair. Then connect above with the address shown under "Wireless debugging" (it's a different port).
 - Another way: with the phone plugged in by cable once, run "adb tcpip 5555" and it will accept connections to its IP until it restarts.
 
+### Web access
+
+The globe button ("Web access") lets you see and control the phone from a browser on another PC, a tablet or another phone on the same network. It is off by default.
+
+1. With the phone connected, click the globe and turn on **Allow web access**.
+2. Use the user and password already set (the password is different on each PC) or change them, and click **Save and apply**.
+3. On the other device, open the address shown in the window and sign in with that user and password.
+
+- The first time, the browser warns that it does not know the certificate: it is the one your PC made to encrypt the connection. Choose to continue.
+- From the browser you can tap, swipe, use the wheel and keyboard, type text, rotate, change the volume and use back, home, recent apps and notifications.
+- It shows the phone of that window, which can be minimized but has to stay connected.
+- It only answers your local network, and five wrong passwords in a row lock that address out for a minute.
+- If the page doesn't load, allow sOC Phone Mirror in Windows Firewall.
+
 ### System tray
 
 - The app lives in the tray: closing or minimizing the window hides it instead of exiting. The first time, a notice appears: "Still running here, in the tray: click to open, or Quit from the menu."
@@ -168,4 +183,4 @@ The Store gets each version a few days after GitHub, once it passes review, so i
 
 ## Privacy
 
-Everything happens between your PC and your phone over the USB cable (or over your local network if you use Wi-Fi): the screen is shown on the PC and your taps go straight to the phone. Nothing is stored except the screenshots you take (in Pictures\Phone Mirror) and the text you copy, and nothing goes out to the internet. No account, no ads, no trackers and no analytics.
+Everything happens between your PC and your phone over the USB cable (or over your local network if you use Wi-Fi): the screen is shown on the PC and your taps go straight to the phone. Nothing is stored except the screenshots you take (in Pictures\Phone Mirror) and the text you copy, and nothing goes out to the internet. If you turn on web access, the screen also goes, encrypted, to the browsers on your local network that sign in with your user and password. No account, no ads, no trackers and no analytics.

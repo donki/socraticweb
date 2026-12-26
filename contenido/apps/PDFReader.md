@@ -7,7 +7,7 @@
   - Google Play (producción): https://play.google.com/store/apps/details?id=com.socratic.pdfreader (en producción; ficha actualizada el 2026-12-17 con marcadores, índice y miniaturas; Mobile/GooglePlayConsole/PDFReader/ficha.md)
   - Microsoft Store: no aplica (solo Android).
   - Tiendas de extensiones de navegador: no aplica
-- descarga_alternativa: https://github.com/donki/PDFReader/releases (última: v2026.12.17.02, APK)
+- descarga_alternativa: https://github.com/donki/PDFReader/releases (última: v2026.12.22.00, APK)
 
 ## Descripción
 
@@ -22,6 +22,7 @@ No tiene anuncios, no pide cuenta y no necesita ningún permiso de almacenamient
 - Biblioteca de documentos recientes, ordenada por última lectura.
 - Continúa donde lo dejaste: cada documento reabre por la última página vista.
 - Pasa de página con el dedo o con los botones de anterior y siguiente.
+- Lee un documento entero solo desplazando: al final de una página, un golpe rápido hacia arriba abre la siguiente.
 - Zoom con pellizco, con doble toque y con botones, hasta 4 aumentos, con el texto nítido.
 - Ir directamente a una página concreta.
 - Miniaturas de las páginas en un panel lateral que se muestra y se oculta.
@@ -77,6 +78,7 @@ Barra inferior, de izquierda a derecha:
 
 Gestos sobre la página:
 - **Deslizar a izquierda o derecha** (sin zoom): pasa a la página siguiente o a la anterior.
+- **Golpe rápido hacia arriba con la página ya al final**: abre la página siguiente por arriba. **Golpe rápido hacia abajo con la página al principio**: abre la anterior por su final. También funciona con zoom. Un arrastre lento no cambia de página.
 - **Pellizcar**: acerca o aleja.
 - **Doble toque**: acerca al doble; otro doble toque vuelve al tamaño de página completa.
 - **Arrastrar** (con zoom): mueve la página ampliada.

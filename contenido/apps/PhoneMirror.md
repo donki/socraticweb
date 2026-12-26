@@ -6,7 +6,7 @@
 - tiendas:
   - Microsoft Store (publicada): https://apps.microsoft.com/detail/9N0S24Z4DLS1 (Josep, 2026-09-29: «En Microsoft Store», 240 mercados, gratis; ficha pública comprobada)
   - Google Play: no aplica (solo Windows).
-- descarga_alternativa: https://github.com/donki/PhoneMirror/releases (última: v2026.9.21.0; ejecutable y paquete MSIX)
+- descarga_alternativa: https://github.com/donki/PhoneMirror/releases (última: v2026.12.26.0; ejecutable y paquete MSIX)
 
 ## Descripción
 
@@ -28,6 +28,7 @@ Todo pasa por el cable (o por tu red local) entre el PC y el móvil: no hay cuen
 - Conexión por Wi-Fi, incluida la vinculación con código de Android 11 o posterior.
 - Vive en la bandeja del sistema, puede arrancar con Windows y abrirse sola al enchufar un móvil.
 - Una ventana por móvil si tienes varios conectados.
+- Acceso web opcional: mira y maneja el móvil desde el navegador de otro equipo de tu red, con usuario, contraseña y conexión cifrada. Viene apagado.
 
 ## Guía de uso (soporte)
 
@@ -122,6 +123,20 @@ De izquierda a derecha:
   - Vincular. Después conecta arriba con la dirección que sale en «Depuración inalámbrica» (es otro puerto).
 - Otra forma: con el móvil enchufado una vez por cable, ejecuta «adb tcpip 5555» y aceptará conexiones a su IP hasta que se reinicie.
 
+### Acceso web
+
+El botón del globo («Acceso web») permite ver y manejar el móvil desde el navegador de otro PC, una tablet u otro móvil de tu misma red. Viene apagado.
+
+1. Con el móvil conectado, pulsa el globo y activa **Permitir el acceso web**.
+2. Usa el usuario y la contraseña que ya vienen puestos (la contraseña es distinta en cada equipo) o cámbialos, y pulsa **Guardar y aplicar**.
+3. Abre en el otro equipo la dirección que aparece en la ventana y entra con ese usuario y esa contraseña.
+
+- La primera vez, el navegador avisa de que no conoce el certificado: es el que ha creado tu PC para cifrar la conexión. Elige continuar.
+- Desde el navegador puedes tocar, deslizar, usar la rueda y el teclado, escribir texto, girar, cambiar el volumen y usar atrás, inicio, recientes y notificaciones.
+- Se ve el móvil de esa ventana, que puede estar minimizada pero tiene que seguir conectada.
+- Solo responde a tu red local, y cinco contraseñas falladas seguidas bloquean esa dirección un minuto.
+- Si la página no carga, permite sOC Phone Mirror en el Firewall de Windows.
+
 ### Bandeja del sistema
 
 - La aplicación vive en la bandeja: cerrar o minimizar la ventana la esconde en vez de salir. La primera vez aparece un aviso: «Sigue aquí, en el área de iconos: clic para abrir, o Salir desde el menú.»
@@ -168,4 +183,4 @@ La Store recibe cada versión unos días después que GitHub, cuando pasa su rev
 
 ## Privacidad
 
-Todo pasa entre tu PC y el móvil por el cable USB (o por tu red local si usas Wi-Fi): la pantalla se muestra en el PC y los toques van directos al móvil. No se guarda nada salvo las capturas que tú hagas (en Imágenes\Phone Mirror) y el texto que copies, y nada sale a internet. Sin cuenta, sin anuncios, sin rastreadores y sin analítica.
+Todo pasa entre tu PC y el móvil por el cable USB (o por tu red local si usas Wi-Fi): la pantalla se muestra en el PC y los toques van directos al móvil. No se guarda nada salvo las capturas que tú hagas (en Imágenes\Phone Mirror) y el texto que copies, y nada sale a internet. Si enciendes el acceso web, la pantalla va también, cifrada, a los navegadores de tu red local que entren con tu usuario y contraseña. Sin cuenta, sin anuncios, sin rastreadores y sin analítica.

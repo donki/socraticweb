@@ -104,5 +104,11 @@
     "capturas_anchas": ["Tools/Scanner/store/microsoft/capturas/01.png",
                         "Tools/Scanner/store/microsoft/capturas/02.png",
                         "Tools/Scanner/store/microsoft/capturas/03.png"]
+  },
+  "remotesoc": {
+    "icono": "Tools/RemoteSoc/assets/play_store_icon.png",
+    "capturas_anchas": ["Tools/RemoteSoc/assets/capturas/02-equipos.png",
+                        "Tools/RemoteSoc/assets/capturas/01-entrar.png",
+                        "Tools/RemoteSoc/assets/capturas/03-guia.png"]
   }
 }

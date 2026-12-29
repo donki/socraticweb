@@ -363,5 +363,25 @@
   "id": 1116,
   "url": "https://socraticweb0.wordpress.com/wp-content/uploads/2026/11/scanner-icono.png",
   "sha": "96803bc0c4a5c90944e0ad10ef54c92a100f7bd82e4b0cf9c72cc4bfe1c39c1d"
+ },
+ "img/remotesoc/escritorio-1.webp": {
+  "id": 2532,
+  "url": "https://socraticweb0.wordpress.com/wp-content/uploads/2026/12/remotesoc-escritorio-1.webp",
+  "sha": "622e26cb3db4bf918599f425a1dc3f0265f6bb1a8b994ab5108d55f7cdc76daf"
+ },
+ "img/remotesoc/escritorio-2.webp": {
+  "id": 2533,
+  "url": "https://socraticweb0.wordpress.com/wp-content/uploads/2026/12/remotesoc-escritorio-2.webp",
+  "sha": "d285b4fd1f0e05642858902361dc21d3d9717be39fcf07db49090572ec925d28"
+ },
+ "img/remotesoc/escritorio-3.webp": {
+  "id": 2534,
+  "url": "https://socraticweb0.wordpress.com/wp-content/uploads/2026/12/remotesoc-escritorio-3.webp",
+  "sha": "f7f3bbd899ee451becfce2e2d8c9e278875b98b51448779faf95bc73f70bb26b"
+ },
+ "img/remotesoc/icono.png": {
+  "id": 2535,
+  "url": "https://socraticweb0.wordpress.com/wp-content/uploads/2026/12/remotesoc-icono.png",
+  "sha": "b4f42d829c5c90a0cf623216d55d1586ebe37e390c7f00c04d9504682660aeee"
  }
 }

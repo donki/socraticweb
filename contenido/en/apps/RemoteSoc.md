@@ -45,7 +45,7 @@ It is free software, with no ads and no trackers.
 - **On the computer you control from**: open `RemoteSocGestor.exe`, in the `client-gestor` folder.
 - **On Android**: install the `.apk` from the same page. Android asks you to allow installing apps from that source.
 
-The first time, the step-by-step guide opens. Settings needs the server address, the access key and the fingerprint. The manager and Android then ask for your user, your password and a code.
+The first time, the step-by-step guide opens. Settings needs the server address, the access key and the fingerprint. The manager and Android then ask for your user, your password and a code, only the first time: the device is remembered.
 
 ### The server web page
 
@@ -64,7 +64,8 @@ At the top right:
 - **Refresh the list**.
 - **Users and my password**: administrators add people, give them a new password, disable them or delete them. Each person can change their own. They also work in the manager and on Android.
 - **Export passwords and server data**: creates a file encrypted for a single device, with its code, or for several, with a passphrase.
-- **About RemoteSoc**: what's new, guide, code, contact, language and legal texts.
+- **Trusted devices**, in Users and my password: the programs already signed in. If you lose a phone, remove it there.
+- **About RemoteSoc**: what's new and guide, contact, language and legal texts.
 - **Sign out**.
 
 During a session, the top bar has the screen shown, the image quality, Ctrl+Alt+Del, the Windows key, the keyboard, full screen and end the session. On a phone, a tap is a click, press and hold is the right button, and two fingers scroll.
@@ -94,7 +95,7 @@ It stays next to the clock, and its window says who is controlling the computer.
 - **Access key** and **certificate SHA-256 fingerprint**: the ones printed by the server installer.
 - **Password to control this computer**, **name** and **group**: only on Windows.
 - **Allow tunnels**: lets whoever controls this computer reach others on its network. Off by default.
-- **Language**: Spanish or English. On Android it is in About.
+- **Language**: Spanish or English. On Android it is in About, and the guide is in Settings.
 
 ## Frequently asked questions
 

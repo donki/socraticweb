@@ -45,7 +45,7 @@ Es software libre, sin anuncios y sin rastreadores.
 - **En el equipo desde el que controlas**: abre `RemoteSocGestor.exe`, de la carpeta `client-gestor`.
 - **En Android**: instala el `.apk` de la misma página. Android te pedirá permiso para instalar aplicaciones de ese origen.
 
-La primera vez se abre la guía paso a paso. En Ajustes hay que poner la dirección del servidor, la clave de acceso y la huella. El gestor y Android piden después tu usuario, tu contraseña y un código.
+La primera vez se abre la guía paso a paso. En Ajustes hay que poner la dirección del servidor, la clave de acceso y la huella. El gestor y Android piden después tu usuario, tu contraseña y un código, solo la primera vez: el dispositivo se recuerda.
 
 ### La web del servidor
 
@@ -64,7 +64,8 @@ Arriba a la derecha:
 - **Actualizar la lista**.
 - **Usuarios y mi contraseña**: quien administra añade personas, les da una contraseña nueva, las desactiva o las borra. Cada una puede cambiar la suya. Valen también en el gestor y en Android.
 - **Exportar contraseñas y datos del servidor**: crea un archivo cifrado para un solo dispositivo, con su código, o para varios, con una frase.
-- **Acerca de RemoteSoc**: novedades, guía, código, contacto, idioma y textos legales.
+- **Dispositivos de confianza**, en Usuarios y mi contraseña: los programas donde ya se ha entrado. Si pierdes un móvil, quítale ahí la confianza.
+- **Acerca de RemoteSoc**: novedades y guía, contacto, idioma y textos legales.
 - **Salir**.
 
 Durante una sesión, la barra de arriba tiene la pantalla que se ve, la calidad de la imagen, Ctrl+Alt+Supr, la tecla Windows, el teclado, la pantalla completa y terminar la sesión. En un móvil, un toque es un clic, mantener pulsado es el botón derecho y dos dedos desplazan.
@@ -94,7 +95,7 @@ Se queda junto al reloj, y su ventana dice quién está controlando el equipo. E
 - **Clave de acceso** y **huella SHA-256 del certificado**: las que escribe el instalador del servidor.
 - **Contraseña para controlar este equipo**, **nombre** y **grupo**: solo en Windows.
 - **Permitir túneles**: deja que quien controle este equipo llegue a otros de su red. Apagado de fábrica.
-- **Idioma**: español o inglés. En Android está en Acerca de.
+- **Idioma**: español o inglés. En Android está en Acerca de, y en Ajustes está la guía.
 
 ## Preguntas frecuentes
 

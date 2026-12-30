@@ -36,7 +36,7 @@ Es software libre, sin anuncios y sin rastreadores.
 
 1. Descarga el `.zip` para Windows de la [página de versiones](https://github.com/donki/RemoteSoc/releases) y descomprímelo en el equipo que hará de servidor.
 2. En la carpeta `server`, ejecuta `install-service.ps1` como administrador. Crea los servicios, abre el cortafuegos y genera las claves.
-3. Apunta lo que escribe al final: la dirección, la huella del certificado, la clave de acceso, la cuenta de gestión y la contraseña de `admin` para la web. Esta última no se vuelve a enseñar.
+3. Apunta lo que escribe al final: la dirección, la huella del certificado, la clave de acceso y la contraseña de `admin`. Esta última no se vuelve a enseñar.
 4. Para entrar desde Internet, redirige en tu router los dos puertos que indica hacia ese equipo.
 
 ### Instalar en los equipos
@@ -45,11 +45,13 @@ Es software libre, sin anuncios y sin rastreadores.
 - **En el equipo desde el que controlas**: abre `RemoteSocGestor.exe`, de la carpeta `client-gestor`.
 - **En Android**: instala el `.apk` de la misma página. Android te pedirá permiso para instalar aplicaciones de ese origen.
 
-La primera vez se abre la guía paso a paso. En Ajustes hay que poner la dirección del servidor, la clave de acceso y la huella; en el gestor y en Android, también la cuenta de gestión.
+La primera vez se abre la guía paso a paso. En Ajustes hay que poner la dirección del servidor, la clave de acceso y la huella. El gestor y Android piden después tu usuario, tu contraseña y un código.
 
 ### La web del servidor
 
 Abre `https://<dirección de tu servidor>:<puerto>/` y entra con el usuario `admin` y su contraseña. El navegador avisa de que no conoce el certificado, porque lo crea tu propio servidor: comprueba que la huella es la que apuntaste.
+
+Desde la versión 2026.12.30.2 hace falta además un código de un solo uso. La primera vez, la web enseña un QR: escanéalo con tu aplicación de códigos y escribe el que te dé. Hazlo nada más instalar el servidor.
 
 Cada equipo de la lista tiene tres botones:
 
@@ -60,6 +62,7 @@ Cada equipo de la lista tiene tres botones:
 Arriba a la derecha:
 
 - **Actualizar la lista**.
+- **Usuarios y mi contraseña**: quien administra añade personas, les da una contraseña nueva, las desactiva o las borra. Cada una puede cambiar la suya. Valen también en el gestor y en Android.
 - **Exportar contraseñas y datos del servidor**: crea un archivo cifrado para un solo dispositivo, con su código, o para varios, con una frase.
 - **Acerca de RemoteSoc**: novedades, guía, código, contacto, idioma y textos legales.
 - **Salir**.
@@ -89,7 +92,6 @@ Se queda junto al reloj, y su ventana dice quién está controlando el equipo. E
 
 - **Servidor**: una o varias direcciones separadas por «;». Se usa la primera que conteste.
 - **Clave de acceso** y **huella SHA-256 del certificado**: las que escribe el instalador del servidor.
-- **Usuario y contraseña de gestión**: solo en el gestor y en Android.
 - **Contraseña para controlar este equipo**, **nombre** y **grupo**: solo en Windows.
 - **Permitir túneles**: deja que quien controle este equipo llegue a otros de su red. Apagado de fábrica.
 - **Idioma**: español o inglés. En Android está en Acerca de.
@@ -98,6 +100,9 @@ Se queda junto al reloj, y su ventana dice quién está controlando el equipo. E
 
 **He perdido la contraseña de admin.**
 En el servidor, como administrador, ejecuta `RemoteSocServer.exe --new-web-password`. Escribe una nueva y cierra las sesiones abiertas con la anterior.
+
+**He perdido el móvil con los códigos.**
+Crea otra contraseña de admin, como en la pregunta anterior. Al entrar con ella, la web enseña un QR nuevo.
 
 **No quiero que la web se vea desde Internet.**
 Pon `"LocalOnly": true` en el apartado `Web` de `remotesoc-server-config.json`. Con `"Enabled": false` se apaga del todo.

@@ -36,7 +36,7 @@ It is free software, with no ads and no trackers.
 
 1. Download the Windows `.zip` from the [releases page](https://github.com/donki/RemoteSoc/releases) and unzip it on the computer that will be the server.
 2. In the `server` folder, run `install-service.ps1` as administrator. It creates the services, opens the firewall and generates the keys.
-3. Write down what it prints at the end: the address, the certificate fingerprint, the access key, the management account and the `admin` password for the web page. The last one is not shown again.
+3. Write down what it prints at the end: the address, the certificate fingerprint, the access key and the `admin` password. The last one is not shown again.
 4. To get in from the Internet, forward the two ports it mentions from your router to that computer.
 
 ### Install on the computers
@@ -45,11 +45,13 @@ It is free software, with no ads and no trackers.
 - **On the computer you control from**: open `RemoteSocGestor.exe`, in the `client-gestor` folder.
 - **On Android**: install the `.apk` from the same page. Android asks you to allow installing apps from that source.
 
-The first time, the step-by-step guide opens. Settings needs the server address, the access key and the fingerprint; the manager and Android also need the management account.
+The first time, the step-by-step guide opens. Settings needs the server address, the access key and the fingerprint. The manager and Android then ask for your user, your password and a code.
 
 ### The server web page
 
 Open `https://<your server address>:<port>/` and sign in with the user `admin` and its password. The browser warns that it does not know the certificate, because your own server creates it: check that the fingerprint is the one you wrote down.
+
+From version 2026.12.30.2 it also needs a one-time code. The first time, the page shows a QR code: scan it with your authenticator app and type the code it gives. Do it right after installing the server.
 
 Each computer in the list has three buttons:
 
@@ -60,6 +62,7 @@ Each computer in the list has three buttons:
 At the top right:
 
 - **Refresh the list**.
+- **Users and my password**: administrators add people, give them a new password, disable them or delete them. Each person can change their own. They also work in the manager and on Android.
 - **Export passwords and server data**: creates a file encrypted for a single device, with its code, or for several, with a passphrase.
 - **About RemoteSoc**: what's new, guide, code, contact, language and legal texts.
 - **Sign out**.
@@ -89,7 +92,6 @@ It stays next to the clock, and its window says who is controlling the computer.
 
 - **Server**: one or more addresses separated by “;”. The first one that answers is used.
 - **Access key** and **certificate SHA-256 fingerprint**: the ones printed by the server installer.
-- **Management user and password**: only in the manager and on Android.
 - **Password to control this computer**, **name** and **group**: only on Windows.
 - **Allow tunnels**: lets whoever controls this computer reach others on its network. Off by default.
 - **Language**: Spanish or English. On Android it is in About.
@@ -98,6 +100,9 @@ It stays next to the clock, and its window says who is controlling the computer.
 
 **I have lost the admin password.**
 On the server, as administrator, run `RemoteSocServer.exe --new-web-password`. It prints a new one and closes the sessions opened with the old one.
+
+**I have lost the phone with the codes.**
+Create another admin password, as in the previous question. When you sign in with it, the page shows a new QR code.
 
 **I do not want the web page to be reachable from the Internet.**
 Set `"LocalOnly": true` in the `Web` section of `remotesoc-server-config.json`. `"Enabled": false` turns it off completely.

@@ -65,7 +65,7 @@
 <ol class="wp-block-list">
 <li>Descarga el <code>.zip</code> para Windows de la <a href="https://github.com/donki/RemoteSoc/releases">página de versiones</a> y descomprímelo en el equipo que hará de servidor.</li>
 <li>En la carpeta <code>server</code>, ejecuta <code>install-service.ps1</code> como administrador. Crea los servicios, abre el cortafuegos y genera las claves.</li>
-<li>Apunta lo que escribe al final: la dirección, la huella del certificado, la clave de acceso, la cuenta de gestión y la contraseña de <code>admin</code> para la web. Esta última no se vuelve a enseñar.</li>
+<li>Apunta lo que escribe al final: la dirección, la huella del certificado, la clave de acceso y la contraseña de <code>admin</code>. Esta última no se vuelve a enseñar.</li>
 <li>Para entrar desde Internet, redirige en tu router los dos puertos que indica hacia ese equipo.</li>
 </ol>
 
@@ -77,11 +77,13 @@
 <li><strong>En Android</strong>: instala el <code>.apk</code> de la misma página. Android te pedirá permiso para instalar aplicaciones de ese origen.</li>
 </ul>
 
-<p>La primera vez se abre la guía paso a paso. En Ajustes hay que poner la dirección del servidor, la clave de acceso y la huella; en el gestor y en Android, también la cuenta de gestión.</p>
+<p>La primera vez se abre la guía paso a paso. En Ajustes hay que poner la dirección del servidor, la clave de acceso y la huella. El gestor y Android piden después tu usuario, tu contraseña y un código.</p>
 
 <h3 id="la-web-del-servidor" class="wp-block-heading has-medium-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--40);font-weight:700;line-height:1.25">La web del servidor</h3>
 
 <p>Abre <code>&lt;https://&amp;lt;dirección&gt; de tu servidor&amp;gt;:&amp;lt;puerto&amp;gt;/</code> y entra con el usuario <code>admin</code> y su contraseña. El navegador avisa de que no conoce el certificado, porque lo crea tu propio servidor: comprueba que la huella es la que apuntaste.</p>
+
+<p>Desde la versión 2026.12.30.2 hace falta además un código de un solo uso. La primera vez, la web enseña un QR: escanéalo con tu aplicación de códigos y escribe el que te dé. Hazlo nada más instalar el servidor.</p>
 
 <p>Cada equipo de la lista tiene tres botones:</p>
 
@@ -95,6 +97,7 @@
 
 <ul class="wp-block-list">
 <li><strong>Actualizar la lista</strong>.</li>
+<li><strong>Usuarios y mi contraseña</strong>: quien administra añade personas, les da una contraseña nueva, las desactiva o las borra. Cada una puede cambiar la suya. Valen también en el gestor y en Android.</li>
 <li><strong>Exportar contraseñas y datos del servidor</strong>: crea un archivo cifrado para un solo dispositivo, con su código, o para varios, con una frase.</li>
 <li><strong>Acerca de RemoteSoc</strong>: novedades, guía, código, contacto, idioma y textos legales.</li>
 <li><strong>Salir</strong>.</li>
@@ -130,7 +133,6 @@
 <ul class="wp-block-list">
 <li><strong>Servidor</strong>: una o varias direcciones separadas por «;». Se usa la primera que conteste.</li>
 <li><strong>Clave de acceso</strong> y <strong>huella SHA-256 del certificado</strong>: las que escribe el instalador del servidor.</li>
-<li><strong>Usuario y contraseña de gestión</strong>: solo en el gestor y en Android.</li>
 <li><strong>Contraseña para controlar este equipo</strong>, <strong>nombre</strong> y <strong>grupo</strong>: solo en Windows.</li>
 <li><strong>Permitir túneles</strong>: deja que quien controle este equipo llegue a otros de su red. Apagado de fábrica.</li>
 <li><strong>Idioma</strong>: español o inglés. En Android está en Acerca de.</li>
@@ -141,6 +143,10 @@
 <div class="wp-block-group">
 <details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>He perdido la contraseña de admin.</strong></summary>
 <p>En el servidor, como administrador, ejecuta <code>RemoteSocServer.exe --new-web-password</code>. Escribe una nueva y cierra las sesiones abiertas con la anterior.</p>
+</details>
+
+<details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>He perdido el móvil con los códigos.</strong></summary>
+<p>Crea otra contraseña de admin, como en la pregunta anterior. Al entrar con ella, la web enseña un QR nuevo.</p>
 </details>
 
 <details class="wp-block-details" style="border-bottom-color:#e2e8f0;border-bottom-width:1px;border-bottom-style:solid;padding-top:18px;padding-bottom:18px"><summary><strong>No quiero que la web se vea desde Internet.</strong></summary>

@@ -65,7 +65,7 @@
 <ol class="wp-block-list">
 <li>Download the Windows <code>.zip</code> from the <a href="https://github.com/donki/RemoteSoc/releases">releases page</a> and unzip it on the computer that will be the server.</li>
 <li>In the <code>server</code> folder, run <code>install-service.ps1</code> as administrator. It creates the services, opens the firewall and generates the keys.</li>
-<li>Write down what it prints at the end: the address, the certificate fingerprint, the access key, the management account and the <code>admin</code> password for the web page. The last one is not shown again.</li>
+<li>Write down what it prints at the end: the address, the certificate fingerprint, the access key and the <code>admin</code> password. The last one is not shown again.</li>
 <li>To get in from the Internet, forward the two ports it mentions from your router to that computer.</li>
 </ol>
 <!-- /wp:list -->
@@ -83,7 +83,7 @@
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
-<p>The first time, the step-by-step guide opens. Settings needs the server address, the access key and the fingerprint; the manager and Android also need the management account.</p>
+<p>The first time, the step-by-step guide opens. Settings needs the server address, the access key and the fingerprint. The manager and Android then ask for your user, your password and a code.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"anchor":"the-server-web-page","style":{"typography":{"fontWeight":"700","lineHeight":"1.25"},"color":{"text":"#0f172a"},"spacing":{"margin":{"top":"var:preset|spacing|40"}}},"fontSize":"medium"} -->
@@ -92,6 +92,10 @@
 
 <!-- wp:paragraph -->
 <p>Open <code>&lt;https://&amp;lt;your&gt; server address&amp;gt;:&amp;lt;port&amp;gt;/</code> and sign in with the user <code>admin</code> and its password. The browser warns that it does not know the certificate, because your own server creates it: check that the fingerprint is the one you wrote down.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>From version 2026.12.30.2 it also needs a one-time code. The first time, the page shows a QR code: scan it with your authenticator app and type the code it gives. Do it right after installing the server.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -113,6 +117,7 @@
 <!-- wp:list -->
 <ul class="wp-block-list">
 <li><strong>Refresh the list</strong>.</li>
+<li><strong>Users and my password</strong>: administrators add people, give them a new password, disable them or delete them. Each person can change their own. They also work in the manager and on Android.</li>
 <li><strong>Export passwords and server data</strong>: creates a file encrypted for a single device, with its code, or for several, with a passphrase.</li>
 <li><strong>About RemoteSoc</strong>: what's new, guide, code, contact, language and legal texts.</li>
 <li><strong>Sign out</strong>.</li>
@@ -166,7 +171,6 @@
 <ul class="wp-block-list">
 <li><strong>Server</strong>: one or more addresses separated by “;”. The first one that answers is used.</li>
 <li><strong>Access key</strong> and <strong>certificate SHA-256 fingerprint</strong>: the ones printed by the server installer.</li>
-<li><strong>Management user and password</strong>: only in the manager and on Android.</li>
 <li><strong>Password to control this computer</strong>, <strong>name</strong> and <strong>group</strong>: only on Windows.</li>
 <li><strong>Allow tunnels</strong>: lets whoever controls this computer reach others on its network. Off by default.</li>
 <li><strong>Language</strong>: Spanish or English. On Android it is in About.</li>

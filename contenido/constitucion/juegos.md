@@ -2,7 +2,7 @@
 - slug: juegos
 - documento: CONSTITUCION-GAMES.md
 - orden: 4
-- actualizado: 2026-09-23
+- actualizado: 2027-01-01
 - lema: Motor libre, recursos con licencia acreditada, sin compras ni anuncios, y 60 imágenes por segundo.
 
 Amplía la constitución general para los videojuegos del catálogo.
@@ -70,7 +70,8 @@ juega en el móvil o con mando.
 
 ## 5. Idiomas
 
-**Qué dice.** Castellano e inglés obligatorios, con todos los textos extraídos a ficheros de
+**Qué dice.** Los cinco idiomas del catálogo (español, inglés, francés, italiano y portugués de Brasil)
+son obligatorios, con todos los textos extraídos a ficheros de
 traducción. Ningún texto escrito dentro de las escenas ni de los scripts.
 
 **Por qué.** Como en el resto del catálogo: traducir tiene que ser rellenar una tabla.

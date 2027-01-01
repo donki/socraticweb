@@ -267,7 +267,7 @@ show what was typed, so a custom one that overlays two boxes is used.
 ### 6.7 Every app shows what's new
 
 **What it says.** There is a **What's new** screen with what changed in the last five versions,
-written for the user and in both languages. It appears on its own the first time the app is opened
+written for the user and in all five languages. It appears on its own the first time the app is opened
 after an update, and afterward it can be opened from the menu or from "About".
 
 **Why.** A new feature nobody knows about might as well not exist; and a change that is not explained
@@ -341,8 +341,11 @@ explain what a feature does.
 
 ## 7. Languages
 
-**What it says.** Spanish and English at a minimum. No text is written inside the code: everything
-goes through the translation service. A new language is first proposed in the ideas list.
+**What it says.** Every app comes in **five languages**: Spanish, English, French, Italian, and Brazilian
+Portuguese, both the interface and the store listings. The first time, the system's language is used,
+or English if it is not one of the five; after that it is chosen in Settings. No text is written
+inside the code: everything goes through the translation service. Any other language is first proposed
+in the ideas list. Apps that already existed are brought up to date in their next version.
 
 **Why.** With the text outside the code, translating means filling in a table rather than hunting for
 sentences throughout the program; and it avoids announcing a half-done language.
@@ -356,7 +359,7 @@ sentences throughout the program; and it avoids announcing a half-done language.
   drop (8.6).
 - It has been tested on a real device, not just an emulator.
 - If the app syncs, it has been tested **on two devices with the same account**.
-- The text is in both languages.
+- The text is in all five languages.
 - It is saved in version control and its documentation is up to date.
 - Someone has checked whether **this website** needs updating (the app's page or its support guide),
   whether the change is big or small, and if needed it is published in the same cycle.
@@ -379,13 +382,13 @@ change in which the app enters a new store.
 
 **Why.** Anyone who arrives at the code should be able to install the app without searching.
 
-### 8.2 Store listings in Spanish and English
+### 8.2 Store listings in all five languages
 
 **What it says.** Every app that goes to the Microsoft Store, and every browser extension that goes to
 a store (the Edge one, the Chrome Web Store, and those of other browsers), has its listings inside
 the repository, one in each language, ready to paste field by field. When two stores ask for the
 same thing, one refers to the other. Screenshots are taken with the real code and **made-up data**,
-never real data or other companies' brands. Both versions say the same thing and change in the same
+never real data or other companies' brands. All versions say the same thing and change in the same
 commit that makes them outdated.
 
 **Why.** A listing that promises a feature that no longer exists is misleading advertising: when sOC
@@ -427,7 +430,7 @@ the app does not yet have its page in the catalog.
 ### 8.6 Automated test suite
 
 **What it says.** Every app has an automated test suite that runs in full with a single command. It
-tests the logic (services, calculations, formats, importers, encryption, that the Spanish and English
+tests the logic (services, calculations, formats, importers, encryption, that the five
 translations have the same keys...), not the interface; and so that the logic can be tested, it is
 moved out of the screens into its own classes. They are real tests (results, edge cases, errors),
 without touching real data, external networks, or servers. Each repository publishes in its README

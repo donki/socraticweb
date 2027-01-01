@@ -87,9 +87,9 @@ heavy pattern only pays off when it solves a problem that actually exists.
 **What it says.** No visible text written in the code: everything comes from a translation catalog.
 If a translation is missing, the default language is used, **never** the internal key. Only the
 languages that are truly translated are advertised. The chosen language is saved and, the first
-time, the system's language is respected. Dates and numbers use the user's format. Spanish and
-English always, also in the store listing, the privacy policy, the release notes, and the legal
-notice.
+time, the system's language is respected. Dates and numbers use the user's format. Always the
+five languages of the catalog, also in the store listing, the release notes, and the legal notice;
+the privacy policy, at least in Spanish and English.
 
 **Why.** Showing a text's internal key or a half-translated language makes the app look broken; and
 respecting the system's language saves people from having to hunt for how to change it.

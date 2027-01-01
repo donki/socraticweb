@@ -88,8 +88,9 @@ pesado solo compensa cuando resuelve un problema que existe.
 **Qué dice.** Ningún texto visible escrito en el código: todo sale de un catálogo de traducciones. Si
 falta una traducción, se usa el idioma por defecto, **nunca** la clave interna. Solo se anuncian los
 idiomas que están traducidos de verdad. El idioma elegido se guarda y, la primera vez, se respeta el
-del sistema. Fechas y números, con el formato del usuario. Castellano e inglés siempre, también en la
-ficha, la política de privacidad, las notas de versión y el aviso legal.
+del sistema. Fechas y números, con el formato del usuario. Siempre los cinco idiomas del
+catálogo, también en la ficha, las notas de versión y el aviso legal; la política de privacidad, como
+mínimo en castellano e inglés.
 
 **Por qué.** Enseñar la clave interna de un texto o un idioma a medias hace que la aplicación parezca
 rota; y respetar el idioma del sistema evita que alguien tenga que buscar cómo cambiarlo.

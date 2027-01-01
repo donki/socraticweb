@@ -2,7 +2,7 @@
 - slug: games
 - documento: CONSTITUCION-GAMES.md
 - orden: 4
-- actualizado: 2026-09-23
+- actualizado: 2027-01-01
 - lema: A free engine, assets with proven licenses, no purchases or ads, and 60 frames per second.
 
 Extends the general constitution for the catalog's video games.
@@ -69,7 +69,8 @@ playing on a phone or with a controller.
 
 ## 5. Languages
 
-**What it says.** Spanish and English are mandatory, with all text extracted into translation
+**What it says.** The five languages of the catalog (Spanish, English, French, Italian, and Brazilian
+Portuguese) are mandatory, with all text extracted into translation
 files. No text written inside scenes or scripts.
 
 **Why.** As in the rest of the catalog: translating should be a matter of filling in a table.

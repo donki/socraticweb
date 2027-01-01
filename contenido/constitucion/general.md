@@ -266,7 +266,7 @@ enseñar lo escrito, así que se usa uno propio que superpone dos casillas.
 ### 6.7 Toda aplicación enseña sus novedades
 
 **Qué dice.** Hay una pantalla de **Novedades** con lo que cambió en las cinco últimas versiones,
-escrito para el usuario y en los dos idiomas. Sale sola la primera vez que se abre la aplicación
+escrito para el usuario y en los cinco idiomas. Sale sola la primera vez que se abre la aplicación
 tras actualizarla, y después se puede abrir desde el menú o desde «Acerca de».
 
 **Por qué.** Una función nueva que nadie sabe que existe es como si no existiera; y un cambio que no
@@ -338,8 +338,11 @@ explicar qué hace una función.
 
 ## 7. Idiomas
 
-**Qué dice.** Castellano e inglés como mínimo. Ningún texto va escrito dentro del código: todo pasa
-por el servicio de traducciones. Un idioma nuevo se propone primero en la lista de ideas.
+**Qué dice.** Toda aplicación está en **cinco idiomas**: español, inglés, francés, italiano y portugués
+de Brasil, tanto la interfaz como las fichas de las tiendas. La primera vez se usa el idioma del
+sistema y, si no es uno de los cinco, el inglés; después se elige en Ajustes. Ningún texto va escrito
+dentro del código: todo pasa por el servicio de traducciones. Cualquier otro idioma se propone
+primero en la lista de ideas. Las aplicaciones que ya existían se ponen al día en su siguiente versión.
 
 **Por qué.** Con los textos fuera del código, traducir es rellenar una tabla y no buscar frases por
 todo el programa; y se evita anunciar un idioma a medias.
@@ -353,7 +356,7 @@ todo el programa; y se evita anunciar un idioma a medias.
   baja (8.6).
 - Se ha probado en un dispositivo real, no solo en un emulador.
 - Si la aplicación sincroniza, se ha probado **en dos dispositivos con la misma cuenta**.
-- Los textos están en los dos idiomas.
+- Los textos están en los cinco idiomas.
 - Está guardada en el control de versiones y su documentación está al día.
 - Se ha mirado si hay que actualizar **esta web** (la página de la aplicación o su guía de soporte),
   sea el cambio grande o pequeño, y si hace falta se publica en el mismo ciclo.
@@ -376,13 +379,13 @@ mismo cambio en que la aplicación entra en una tienda nueva.
 
 **Por qué.** Quien llega al código tiene que poder instalar la aplicación sin buscar.
 
-### 8.2 Fichas de tienda en castellano e inglés
+### 8.2 Fichas de tienda en los cinco idiomas
 
 **Qué dice.** Toda aplicación que va a la Microsoft Store, y toda extensión de navegador que va a una
 tienda (la de Edge, la Chrome Web Store y la de otros navegadores), tiene sus fichas dentro del
 repositorio, una en cada idioma, listas para pegar campo a campo. Cuando dos tiendas piden lo mismo,
 una remite a la otra. Las capturas se hacen con el código real y **datos inventados**, nunca datos
-reales ni marcas ajenas. Las dos versiones dicen lo mismo y cambian en el mismo commit que las deja
+reales ni marcas ajenas. Todas las versiones dicen lo mismo y cambian en el mismo commit que las deja
 viejas.
 
 **Por qué.** Una ficha que promete una función que ya no existe es publicidad engañosa: cuando sOC
@@ -424,7 +427,7 @@ aunque la aplicación aún no tenga su página en el catálogo.
 
 **Qué dice.** Toda aplicación tiene un banco de pruebas automatizadas que se ejecuta entero con una
 sola orden. Prueba la lógica —servicios, cálculos, formatos, importadores, cifrado, que las
-traducciones en castellano e inglés tengan las mismas claves…—, no la interfaz; y para que la lógica
+cinco traducciones tengan las mismas claves…—, no la interfaz; y para que la lógica
 se pueda probar, se saca de las pantallas a clases propias. Son pruebas de verdad (resultados, casos
 límite, errores), sin tocar datos reales, red externa ni servidores. Cada repositorio publica en su
 README tres cifras con fecha: **cuántas pruebas hay** (y cuántas pasan), **qué parte del código

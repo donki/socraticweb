@@ -36,7 +36,7 @@
 
 <h1 class="wp-block-heading has-large-font-size has-text-color" style="color:#ffffff;font-weight:700;line-height:1.08;letter-spacing:-0.02em">Mobile apps constitution</h1>
 
-<p class="has-text-color" style="color:#e0e7ff;font-size:1.2rem;line-height:1.6">Signing, versions, permissions, Google Play rules, the back button, the two apps that use a server and moving to production.</p>
+<p class="has-text-color" style="color:#e0e7ff;font-size:1.2rem;line-height:1.6">Signing, versions, permissions, Google Play rules, the back button and moving to production.</p>
 
 <div class="wp-block-buttons"><div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="https://github.com/donki/constitution/blob/main/CONSTITUCION-MOBILE.md" style="border-radius:10px;color:#4338ca;background-color:#ffffff;padding-top:12px;padding-bottom:12px;padding-left:22px;padding-right:22px" target="_blank" rel="noreferrer noopener">Full text on GitHub</a></div>
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-text-color wp-element-button" href="../../en/constitucion/index.html" style="border-width:1.5px;border-style:solid;border-radius:10px;color:#ffffff;padding-top:12px;padding-bottom:12px;padding-left:22px;padding-right:22px">The whole constitution</a></div>
@@ -44,19 +44,17 @@
 </div>
 
 <div class="wp-block-group alignfull soc-sec" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--70);margin-top:0;margin-bottom:0">
-<p class="has-text-color" style="color:#64748b;font-size:0.9rem;font-weight:600">Text last updated: October 1, 2026</p>
+<p class="has-text-color" style="color:#64748b;font-size:0.9rem;font-weight:600">Text last updated: January 1, 2027</p>
 
 <div class="wp-block-group soc-card has-border-color has-background" style="border-color:#e2e8f0;border-width:1px;border-radius:16px;background-color:#f8fafc;padding-top:28px;padding-bottom:28px;padding-left:28px;padding-right:28px">
 <p class="has-text-color" style="color:#0f172a"><strong>On this page</strong></p>
 
-<ul class="wp-block-list"><li><a href="#1-structure">1. Structure</a></li><li><a href="#2-signing">2. Signing</a></li><li><a href="#3-versions">3. Versions</a></li><li><a href="#4-permissions">4. Permissions</a></li><li><a href="#5-google-play-rules">5. Google Play rules</a></li><li><a href="#6-publishing">6. Publishing</a></li><li><a href="#7-interface">7. Interface</a></li><li><a href="#8-task-manager-account-server-and-encryption">8. Task Manager: account, server and encryption</a></li><li><a href="#9-device-testing">9. Device testing</a></li><li><a href="#10-family-together-anonymous-user-server-notifications-and-location">10. Family Together: anonymous user, server, notifications and location</a></li><li><a href="#11-moving-to-production-on-google-play-the-questionnaire-ready">11. Moving to production on Google Play: the questionnaire, ready</a></li></ul>
+<ul class="wp-block-list"><li><a href="#1-structure">1. Structure</a></li><li><a href="#2-signing">2. Signing</a></li><li><a href="#3-versions">3. Versions</a></li><li><a href="#4-permissions">4. Permissions</a></li><li><a href="#5-google-play-rules">5. Google Play rules</a></li><li><a href="#6-publishing">6. Publishing</a></li><li><a href="#7-interface">7. Interface</a></li><li><a href="#9-device-testing">9. Device testing</a></li><li><a href="#11-moving-to-production-on-google-play-the-questionnaire-ready">11. Moving to production on Google Play: the questionnaire, ready</a></li></ul>
 </div>
 
 <p>Extends the general constitution for the apps built with .NET MAUI. Each one targets <strong>Android,
-Windows or both</strong>, from the same project. On Google Play there are File Manager, Hiker, Music
-Player, PDF Reader, QuitSmoke, SMS Forwarder, TXT Reader and sOC Uninstaller, which is also on the
-Microsoft Store. Task Manager is distributed outside Play and is the only one with a desktop client
-and a server; Family Together, for family location sharing, is in development.</p>
+Windows or both</strong>, from the same project. What only binds one app is in its own constitution, inside
+its repository.</p>
 
 <h2 id="1-structure" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">1. Structure</h2>
 
@@ -94,7 +92,7 @@ and TDT Online.</p>
 
 <h3 id="23-two-inherited-exceptions" class="wp-block-heading has-medium-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--40);font-weight:700;line-height:1.25">2.3 Two inherited exceptions</h3>
 
-<p><strong>What it says.</strong> Task Manager and TDT Online were registered with their own upload key before this
+<p><strong>What it says.</strong> Two apps were registered with their own upload key before this
 rule, and on Play it can no longer be changed. What they upload to Play goes with their own key;
 what gets installed over a cable, with the common one. This is not to be repeated.</p>
 
@@ -231,35 +229,6 @@ anywhere. Until .NET MAUI supports it, it is turned off in the manifest. It does
 emulator with an older Android version: only on a real phone with Android 16 (it was discovered
 with File Manager in September 2026).</p>
 
-<h2 id="8-task-manager-account-server-and-encryption" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">8. Task Manager: account, server and encryption</h2>
-
-<p>It is the app with an account and a server, and its description has to match word for word the
-privacy policy and the listing.</p>
-
-<ul class="wp-block-list">
-<li><strong>Sign-in with an account the user already has</strong>, from Google or Microsoft, using the standard
-  sign-in protocol (OAuth 2.0 with PKCE) against the provider itself. We never see the password.
-  Microsoft sign-in is built but hidden until it is tested with a real account.</li>
-<li><strong>Server:</strong> a managed database service, hosted in the United Kingdom. It is the only third party,
-  and only as hosting.</li>
-<li><strong>What is stored:</strong> tasks, lists, steps, attachments, profiles, groups and their members, and
-  records of what was deleted (only identifier and date, no text).</li>
-<li><strong>What is encrypted:</strong> titles, notes, tags, list and step names, attachment names and addresses,
-  group name, nicknames, and from the profile the name, email and photo. With AES-256-GCM.</li>
-<li><strong>What is not encrypted, on purpose:</strong> dates, flags, numbers, identifiers, the code for joining a
-  group (it is what gets searched on) and the hash of its password (it has to be compared).</li>
-<li><strong>Authorization is checked on the server</strong>, row by row. The app not asking for something protects
-  nothing.</li>
-<li><strong>It keeps working without the server</strong>: the data is also on the device; what you lose is sync.</li>
-<li><strong>Notification between devices is not instant</strong>, and that is a decision: one pass every 30
-  minutes plus the refresh button.</li>
-</ul>
-
-<p><strong>Why.</strong> It is the app in the catalog that handles the most personal data, so how it treats that
-data is written down in detail so it can be looked up without opening the code. Instant
-notifications would require Google's notification service and its associated project, and for a
-to-do list it is not worth it.</p>
-
 <h2 id="9-device-testing" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">9. Device testing</h2>
 
 <p><strong>What it says.</strong> There is a reference phone and a reference tablet, and each app's test material
@@ -270,51 +239,6 @@ installed from Google Play, because the signature is different: you have to unin
 
 <p><strong>Why.</strong> These are errors that throw you off and waste a lot of time the first time; once written
 down, the second time takes ten seconds.</p>
-
-<h2 id="10-family-together-anonymous-user-server-notifications-and-location" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">10. Family Together: anonymous user, server, notifications and location</h2>
-
-<p>Family Together shares location within a closed family group. Its own rules:</p>
-
-<ul class="wp-block-list">
-<li><strong>Anonymous user</strong> created when it is first opened: just a display name and, optionally, a
-  picture. Linking Google or Microsoft is optional and serves to recover the user on a new phone;
-  that link is verified on the server, recovering moves the groups to the new phone, two users are
-  never merged, and an account already linked to someone else is rejected with a notice.</li>
-<li><strong>Server:</strong> for now, a managed database service; the goal is our own installation of the same
-  server (open source) in the cloud, in the European Union. <strong>Without a daily backup outside the
-  server it does not go to production</strong>, only the secure web port is opened, admin access uses a
-  key and the dashboards are not public. Without the server the app does not work, because its
-  whole point is sharing.</li>
-<li><strong>Row-level permissions on every table</strong>: each person only sees what belongs to their groups, and
-  joining, approving, removing or recovering is only done through server functions that check the
-  role of whoever asks. A test with a user from another group must return nothing.</li>
-<li><strong>Encryption:</strong> group name, member names and pictures, zone names <strong>and the coordinates too</strong>,
-  with the group key. That key <strong>never passes through the server in the clear</strong>: it goes from phone
-  to phone encrypted with a key exchange (ECDH). The only things left unencrypted are dates,
-  identifiers, battery and the invitation code.</li>
-<li><strong>One position for each group</strong> you share with, encrypted with that group's key, and it is kept
-  for <strong>30 days</strong>; after that it deletes itself.</li>
-<li><strong>Instant notifications</strong> with Google's notification service, messaging only: messages carry only
-  identifiers and the text is put together on the phone; recipients are worked out by the server
-  when sending; each notification has an identifier to discard duplicates, and there are separate
-  channels for SOS, zones and requests.</li>
-<li><strong>The map</strong> uses a free map library <strong>bundled inside the app</strong> and an open map style that needs no
-  key. No Google Maps and no Google Play services for the map.</li>
-<li><strong>Background location</strong> with a foreground service: it is sent when you move more than 25 meters,
-  inaccurate readings are discarded, and offline they are queued with their original time. There
-  is a guide so the manufacturer's battery saver does not cut it off.</li>
-<li><strong>Only the last phone that signed in shares location</strong>: when the user is recovered on another
-  one, the previous one stops sending.</li>
-<li><strong>Permissions</strong> (precise and background location, foreground service, notifications and camera to
-  read the QR code), all declared in the console, with a video and explained in the listing.</li>
-</ul>
-
-<p><strong>Why.</strong> A family's location is among the most sensitive data there is. That is why even the
-coordinates are encrypted (the database does not need them: zones are detected on the phone), the
-server never sees the group key, and storing one position per group means pausing is enforced at
-the source: what was recorded while paused for a group never reaches it. Notification messages
-carry no text so that the service delivering them does not know what they say, and the map is
-inside the app so it does not depend on loading it from outside.</p>
 
 <h2 id="11-moving-to-production-on-google-play-the-questionnaire-ready" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">11. Moving to production on Google Play: the questionnaire, ready</h2>
 

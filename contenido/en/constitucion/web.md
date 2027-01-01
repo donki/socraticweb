@@ -2,7 +2,7 @@
 - slug: web
 - documento: CONSTITUCION-WEB.md
 - orden: 5
-- actualizado: 2026-09-29
+- actualizado: 2027-01-01
 - lema: This very website: no tracking, a single privacy policy, bilingual, and every app explained screen by screen.
 
 Extends the general constitution for this website and for any of the project's internet services.
@@ -34,8 +34,7 @@ devices and break less.
 - It is written **generically, by case**: apps that run entirely on the device, and apps that sync
   and need an account and a server. Each one accesses only what it needs for the feature it
   advertises; the permission details go in its listing.
-- **Exception**: an app that handles a different kind of data gets its own section. Today that's
-  Family Together, which shares location within a group; its section says what is sent and how
+- **Exception**: an app that handles a different kind of data gets its own section, which says what is sent and how
   often, how it's encrypted, how long it's kept, how it's deleted, and which third parties receive
   it, by name, because the law requires it.
 - The "syncs" case has its conditions in writing: an account the user already has, without seeing
@@ -149,8 +148,8 @@ problems and the like.
 
 ## 5. Server services
 
-**What it says.** Today the only server is Task Manager's managed database service (and Family
-Together's, in development), and although it isn't ours, the rules are the same or stricter:
+**What it says.** It makes no difference whether the server is ours or a third party's: the rules are
+the same or stricter. Which server each app uses is in its own constitution.
 
 - HTTPS required, secrets outside the repository, strong authentication, rate limiting, and
   logging.

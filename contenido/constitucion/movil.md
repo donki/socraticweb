@@ -2,14 +2,12 @@
 - slug: movil
 - documento: CONSTITUCION-MOBILE.md
 - orden: 2
-- actualizado: 2026-10-01
-- lema: Firma, versiones, permisos, reglas de Google Play, el botón de atrás, las dos aplicaciones que usan servidor y el paso a producción.
+- actualizado: 2027-01-01
+- lema: Firma, versiones, permisos, reglas de Google Play, el botón de atrás y el paso a producción.
 
 Amplía la constitución general para las aplicaciones hechas con .NET MAUI. Cada una tiene por
-objetivo **Android, Windows o los dos**, con el mismo proyecto. En Google Play están File Manager,
-Hiker, Music Player, PDF Reader, QuitSmoke, SMS Forwarder, TXT Reader y sOC Uninstaller, que además
-está en la Microsoft Store. Task Manager se reparte fuera de Play y es la única con cliente de
-escritorio y servidor; Family Together, de localización familiar, está en desarrollo.
+objetivo **Android, Windows o los dos**, con el mismo proyecto. Lo que solo obliga a una aplicación
+está en su propia constitución, dentro de su repositorio.
 
 ## 1. Estructura
 
@@ -47,7 +45,7 @@ Online.
 
 ### 2.3 Dos excepciones heredadas
 
-**Qué dice.** Task Manager y TDT Online se dieron de alta con clave de subida propia antes de esta
+**Qué dice.** Dos aplicaciones se dieron de alta con clave de subida propia antes de esta
 regla, y en Play ya no se puede cambiar. Lo que suben a Play va con su clave; lo que se instala por
 cable, con la común. No se repite.
 
@@ -186,33 +184,6 @@ cualquier sitio. Hasta que .NET MAUI lo soporte, se desactiva en el manifiesto. 
 una versión anterior de Android no se ve: solo en un móvil real con Android 16 (se descubrió con File
 Manager en septiembre de 2026).
 
-## 8. Task Manager: cuenta, servidor y cifrado
-
-Es la aplicación con cuenta y servidor, y su descripción tiene que coincidir palabra por palabra con
-la política de privacidad y con la ficha.
-
-- **Entrada con una cuenta que el usuario ya tiene**, de Google o de Microsoft, con el protocolo
-  estándar de inicio de sesión (OAuth 2.0 con PKCE) contra el propio proveedor. Nunca vemos la
-  contraseña. La entrada con Microsoft está hecha pero oculta hasta probarla con una cuenta real.
-- **Servidor:** un servicio de base de datos gestionado, alojado en Reino Unido. Es el único tercero,
-  y solo como alojamiento.
-- **Qué se guarda:** tareas, listas, pasos, adjuntos, perfiles, grupos y sus miembros, y apuntes de
-  lo borrado (solo identificador y fecha, sin texto).
-- **Qué va cifrado:** títulos, notas, etiquetas, nombres de lista y de paso, nombre y dirección de los
-  adjuntos, nombre de grupo, apodos, y del perfil el nombre, el correo y la foto. Con AES-256-GCM.
-- **Qué no va cifrado, a propósito:** fechas, marcas, números, identificadores, el código para unirse
-  a un grupo (es por donde se busca) y el hash de su clave (hay que compararlo).
-- **La autorización se comprueba en el servidor**, fila a fila. Que la aplicación no pida algo no
-  protege nada.
-- **Sin servidor sigue funcionando**: los datos están también en el dispositivo; lo que se pierde es
-  sincronizar.
-- **El aviso entre dispositivos no es inmediato**, y es una decisión: una pasada cada 30 minutos más
-  el botón de refrescar.
-
-**Por qué.** Es la aplicación del catálogo que más datos personales toca, así que su tratamiento se
-escribe con detalle para poder consultarlo sin abrir el código. Un aviso instantáneo exigiría el
-servicio de avisos de Google y su proyecto asociado, y para una lista de tareas no compensa.
-
 ## 9. Pruebas en dispositivo
 
 **Qué dice.** Hay un móvil y una tableta de referencia, y el material de pruebas de cada aplicación se
@@ -223,49 +194,6 @@ instalada desde Google Play, porque la firma es distinta: hay que desinstalar pr
 
 **Por qué.** Son errores que despistan y que hacen perder mucho tiempo la primera vez; apuntados, la
 segunda son diez segundos.
-
-## 10. Family Together: usuario anónimo, servidor, avisos y ubicación
-
-Family Together comparte la ubicación dentro de un grupo familiar cerrado. Sus reglas propias:
-
-- **Usuario anónimo** creado al abrirla por primera vez: solo un nombre visible y, si se quiere, una
-  imagen. Vincular Google o Microsoft es opcional y sirve para recuperar el usuario en un móvil
-  nuevo; esa vinculación se verifica en el servidor, al recuperar se pasan los grupos al móvil nuevo,
-  nunca se fusionan dos usuarios, y una cuenta ya vinculada a otro se rechaza con aviso.
-- **Servidor:** de momento, un servicio de base de datos gestionado; el destino es una instalación
-  propia del mismo servidor (de código abierto) en la nube, en la Unión Europea. **Sin copia de
-  seguridad diaria fuera del servidor no se pasa a producción**, solo se abre el puerto seguro de la
-  web, el acceso de administración va con clave y los paneles no son públicos. Sin servidor la
-  aplicación no funciona, porque su razón de ser es compartir.
-- **Permisos por fila en todas las tablas**: cada persona solo ve lo de sus grupos, y unirse, aprobar,
-  expulsar o recuperar solo se hace con funciones del servidor que comprueban el papel de quien lo
-  pide. Una prueba con un usuario de otro grupo no debe devolver nada.
-- **Cifrado:** nombre del grupo, nombres e imágenes de los miembros, nombres de las zonas **y también
-  las coordenadas**, con la clave del grupo. Esa clave **nunca pasa en claro por el servidor**: va de
-  móvil a móvil cifrada con un intercambio de claves (ECDH). Sin cifrar solo quedan fechas,
-  identificadores, batería y el código de invitación.
-- **Una posición por cada grupo** en el que se comparte, cifrada con la clave de ese grupo, y se
-  guarda **30 días**; después se borra sola.
-- **Avisos al momento** con el servicio de avisos de Google, solo mensajería: los mensajes llevan solo
-  identificadores y el texto se monta en el móvil; los destinatarios los calcula el servidor al
-  enviar; cada aviso tiene un identificador para descartar repetidos, y hay canales separados para
-  SOS, zonas y solicitudes.
-- **El mapa** usa una biblioteca de mapas libre **empaquetada dentro de la aplicación** y un estilo de
-  mapa abierto que no pide clave. Nada de Google Maps ni de los servicios de Google Play para el mapa.
-- **Ubicación en segundo plano** con un servicio en primer plano: se envía cuando uno se mueve más de
-  25 metros, se descartan las lecturas imprecisas, y sin conexión se guardan en cola con su hora
-  original. Hay una guía para que el ahorro de batería del fabricante no la corte.
-- **Solo el último móvil que ha entrado comparte ubicación**: al recuperar el usuario en otro, el
-  anterior deja de enviar.
-- **Permisos** (ubicación precisa y en segundo plano, servicio en primer plano, notificaciones y
-  cámara para leer el código QR), todos declarados en la consola, con vídeo y explicados en la ficha.
-
-**Por qué.** La ubicación de una familia es de los datos más delicados que existen. Por eso se cifran
-hasta las coordenadas (la base de datos no las necesita: las zonas se detectan en el móvil), la
-clave del grupo nunca la ve el servidor, y guardar una posición por grupo hace que la pausa se cumpla
-en origen: lo registrado mientras se estaba en pausa para un grupo nunca le llega. Los mensajes de
-aviso no llevan texto para que el servicio que los entrega no sepa qué dicen, y el mapa va dentro de
-la aplicación para no depender de cargarlo de fuera.
 
 ## 11. Paso a producción en Google Play: el cuestionario, preparado
 

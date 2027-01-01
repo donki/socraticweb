@@ -36,7 +36,7 @@
 
 <h1 class="wp-block-heading has-large-font-size has-text-color" style="color:#ffffff;font-weight:700;line-height:1.08;letter-spacing:-0.02em">Constitución de las aplicaciones móviles</h1>
 
-<p class="has-text-color" style="color:#e0e7ff;font-size:1.2rem;line-height:1.6">Firma, versiones, permisos, reglas de Google Play, el botón de atrás, las dos aplicaciones que usan servidor y el paso a producción.</p>
+<p class="has-text-color" style="color:#e0e7ff;font-size:1.2rem;line-height:1.6">Firma, versiones, permisos, reglas de Google Play, el botón de atrás y el paso a producción.</p>
 
 <div class="wp-block-buttons"><div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="https://github.com/donki/constitution/blob/main/CONSTITUCION-MOBILE.md" style="border-radius:10px;color:#4338ca;background-color:#ffffff;padding-top:12px;padding-bottom:12px;padding-left:22px;padding-right:22px" target="_blank" rel="noreferrer noopener">Texto completo en GitHub</a></div>
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-text-color wp-element-button" href="../constitucion/index.html" style="border-width:1.5px;border-style:solid;border-radius:10px;color:#ffffff;padding-top:12px;padding-bottom:12px;padding-left:22px;padding-right:22px">Toda la constitución</a></div>
@@ -44,19 +44,17 @@
 </div>
 
 <div class="wp-block-group alignfull soc-sec" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--70);margin-top:0;margin-bottom:0">
-<p class="has-text-color" style="color:#64748b;font-size:0.9rem;font-weight:600">Última actualización del texto: 1 de octubre de 2026</p>
+<p class="has-text-color" style="color:#64748b;font-size:0.9rem;font-weight:600">Última actualización del texto: 1 de enero de 2027</p>
 
 <div class="wp-block-group soc-card has-border-color has-background" style="border-color:#e2e8f0;border-width:1px;border-radius:16px;background-color:#f8fafc;padding-top:28px;padding-bottom:28px;padding-left:28px;padding-right:28px">
 <p class="has-text-color" style="color:#0f172a"><strong>En esta página</strong></p>
 
-<ul class="wp-block-list"><li><a href="#1-estructura">1. Estructura</a></li><li><a href="#2-firma">2. Firma</a></li><li><a href="#3-versiones">3. Versiones</a></li><li><a href="#4-permisos">4. Permisos</a></li><li><a href="#5-reglas-de-google-play">5. Reglas de Google Play</a></li><li><a href="#6-publicacion">6. Publicación</a></li><li><a href="#7-interfaz">7. Interfaz</a></li><li><a href="#8-task-manager-cuenta-servidor-y-cifrado">8. Task Manager: cuenta, servidor y cifrado</a></li><li><a href="#9-pruebas-en-dispositivo">9. Pruebas en dispositivo</a></li><li><a href="#10-family-together-usuario-anonimo-servidor-avisos-y-ubicacion">10. Family Together: usuario anónimo, servidor, avisos y ubicación</a></li><li><a href="#11-paso-a-produccion-en-google-play-el-cuestionario-preparado">11. Paso a producción en Google Play: el cuestionario, preparado</a></li></ul>
+<ul class="wp-block-list"><li><a href="#1-estructura">1. Estructura</a></li><li><a href="#2-firma">2. Firma</a></li><li><a href="#3-versiones">3. Versiones</a></li><li><a href="#4-permisos">4. Permisos</a></li><li><a href="#5-reglas-de-google-play">5. Reglas de Google Play</a></li><li><a href="#6-publicacion">6. Publicación</a></li><li><a href="#7-interfaz">7. Interfaz</a></li><li><a href="#9-pruebas-en-dispositivo">9. Pruebas en dispositivo</a></li><li><a href="#11-paso-a-produccion-en-google-play-el-cuestionario-preparado">11. Paso a producción en Google Play: el cuestionario, preparado</a></li></ul>
 </div>
 
 <p>Amplía la constitución general para las aplicaciones hechas con .NET MAUI. Cada una tiene por
-objetivo <strong>Android, Windows o los dos</strong>, con el mismo proyecto. En Google Play están File Manager,
-Hiker, Music Player, PDF Reader, QuitSmoke, SMS Forwarder, TXT Reader y sOC Uninstaller, que además
-está en la Microsoft Store. Task Manager se reparte fuera de Play y es la única con cliente de
-escritorio y servidor; Family Together, de localización familiar, está en desarrollo.</p>
+objetivo <strong>Android, Windows o los dos</strong>, con el mismo proyecto. Lo que solo obliga a una aplicación
+está en su propia constitución, dentro de su repositorio.</p>
 
 <h2 id="1-estructura" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">1. Estructura</h2>
 
@@ -94,7 +92,7 @@ Online.</p>
 
 <h3 id="23-dos-excepciones-heredadas" class="wp-block-heading has-medium-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--40);font-weight:700;line-height:1.25">2.3 Dos excepciones heredadas</h3>
 
-<p><strong>Qué dice.</strong> Task Manager y TDT Online se dieron de alta con clave de subida propia antes de esta
+<p><strong>Qué dice.</strong> Dos aplicaciones se dieron de alta con clave de subida propia antes de esta
 regla, y en Play ya no se puede cambiar. Lo que suben a Play va con su clave; lo que se instala por
 cable, con la común. No se repite.</p>
 
@@ -233,35 +231,6 @@ cualquier sitio. Hasta que .NET MAUI lo soporte, se desactiva en el manifiesto. 
 una versión anterior de Android no se ve: solo en un móvil real con Android 16 (se descubrió con File
 Manager en septiembre de 2026).</p>
 
-<h2 id="8-task-manager-cuenta-servidor-y-cifrado" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">8. Task Manager: cuenta, servidor y cifrado</h2>
-
-<p>Es la aplicación con cuenta y servidor, y su descripción tiene que coincidir palabra por palabra con
-la política de privacidad y con la ficha.</p>
-
-<ul class="wp-block-list">
-<li><strong>Entrada con una cuenta que el usuario ya tiene</strong>, de Google o de Microsoft, con el protocolo
-  estándar de inicio de sesión (OAuth 2.0 con PKCE) contra el propio proveedor. Nunca vemos la
-  contraseña. La entrada con Microsoft está hecha pero oculta hasta probarla con una cuenta real.</li>
-<li><strong>Servidor:</strong> un servicio de base de datos gestionado, alojado en Reino Unido. Es el único tercero,
-  y solo como alojamiento.</li>
-<li><strong>Qué se guarda:</strong> tareas, listas, pasos, adjuntos, perfiles, grupos y sus miembros, y apuntes de
-  lo borrado (solo identificador y fecha, sin texto).</li>
-<li><strong>Qué va cifrado:</strong> títulos, notas, etiquetas, nombres de lista y de paso, nombre y dirección de los
-  adjuntos, nombre de grupo, apodos, y del perfil el nombre, el correo y la foto. Con AES-256-GCM.</li>
-<li><strong>Qué no va cifrado, a propósito:</strong> fechas, marcas, números, identificadores, el código para unirse
-  a un grupo (es por donde se busca) y el hash de su clave (hay que compararlo).</li>
-<li><strong>La autorización se comprueba en el servidor</strong>, fila a fila. Que la aplicación no pida algo no
-  protege nada.</li>
-<li><strong>Sin servidor sigue funcionando</strong>: los datos están también en el dispositivo; lo que se pierde es
-  sincronizar.</li>
-<li><strong>El aviso entre dispositivos no es inmediato</strong>, y es una decisión: una pasada cada 30 minutos más
-  el botón de refrescar.</li>
-</ul>
-
-<p><strong>Por qué.</strong> Es la aplicación del catálogo que más datos personales toca, así que su tratamiento se
-escribe con detalle para poder consultarlo sin abrir el código. Un aviso instantáneo exigiría el
-servicio de avisos de Google y su proyecto asociado, y para una lista de tareas no compensa.</p>
-
 <h2 id="9-pruebas-en-dispositivo" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">9. Pruebas en dispositivo</h2>
 
 <p><strong>Qué dice.</strong> Hay un móvil y una tableta de referencia, y el material de pruebas de cada aplicación se
@@ -272,51 +241,6 @@ instalada desde Google Play, porque la firma es distinta: hay que desinstalar pr
 
 <p><strong>Por qué.</strong> Son errores que despistan y que hacen perder mucho tiempo la primera vez; apuntados, la
 segunda son diez segundos.</p>
-
-<h2 id="10-family-together-usuario-anonimo-servidor-avisos-y-ubicacion" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">10. Family Together: usuario anónimo, servidor, avisos y ubicación</h2>
-
-<p>Family Together comparte la ubicación dentro de un grupo familiar cerrado. Sus reglas propias:</p>
-
-<ul class="wp-block-list">
-<li><strong>Usuario anónimo</strong> creado al abrirla por primera vez: solo un nombre visible y, si se quiere, una
-  imagen. Vincular Google o Microsoft es opcional y sirve para recuperar el usuario en un móvil
-  nuevo; esa vinculación se verifica en el servidor, al recuperar se pasan los grupos al móvil nuevo,
-  nunca se fusionan dos usuarios, y una cuenta ya vinculada a otro se rechaza con aviso.</li>
-<li><strong>Servidor:</strong> de momento, un servicio de base de datos gestionado; el destino es una instalación
-  propia del mismo servidor (de código abierto) en la nube, en la Unión Europea. <strong>Sin copia de
-  seguridad diaria fuera del servidor no se pasa a producción</strong>, solo se abre el puerto seguro de la
-  web, el acceso de administración va con clave y los paneles no son públicos. Sin servidor la
-  aplicación no funciona, porque su razón de ser es compartir.</li>
-<li><strong>Permisos por fila en todas las tablas</strong>: cada persona solo ve lo de sus grupos, y unirse, aprobar,
-  expulsar o recuperar solo se hace con funciones del servidor que comprueban el papel de quien lo
-  pide. Una prueba con un usuario de otro grupo no debe devolver nada.</li>
-<li><strong>Cifrado:</strong> nombre del grupo, nombres e imágenes de los miembros, nombres de las zonas <strong>y también
-  las coordenadas</strong>, con la clave del grupo. Esa clave <strong>nunca pasa en claro por el servidor</strong>: va de
-  móvil a móvil cifrada con un intercambio de claves (ECDH). Sin cifrar solo quedan fechas,
-  identificadores, batería y el código de invitación.</li>
-<li><strong>Una posición por cada grupo</strong> en el que se comparte, cifrada con la clave de ese grupo, y se
-  guarda <strong>30 días</strong>; después se borra sola.</li>
-<li><strong>Avisos al momento</strong> con el servicio de avisos de Google, solo mensajería: los mensajes llevan solo
-  identificadores y el texto se monta en el móvil; los destinatarios los calcula el servidor al
-  enviar; cada aviso tiene un identificador para descartar repetidos, y hay canales separados para
-  SOS, zonas y solicitudes.</li>
-<li><strong>El mapa</strong> usa una biblioteca de mapas libre <strong>empaquetada dentro de la aplicación</strong> y un estilo de
-  mapa abierto que no pide clave. Nada de Google Maps ni de los servicios de Google Play para el mapa.</li>
-<li><strong>Ubicación en segundo plano</strong> con un servicio en primer plano: se envía cuando uno se mueve más de
-  25 metros, se descartan las lecturas imprecisas, y sin conexión se guardan en cola con su hora
-  original. Hay una guía para que el ahorro de batería del fabricante no la corte.</li>
-<li><strong>Solo el último móvil que ha entrado comparte ubicación</strong>: al recuperar el usuario en otro, el
-  anterior deja de enviar.</li>
-<li><strong>Permisos</strong> (ubicación precisa y en segundo plano, servicio en primer plano, notificaciones y
-  cámara para leer el código QR), todos declarados en la consola, con vídeo y explicados en la ficha.</li>
-</ul>
-
-<p><strong>Por qué.</strong> La ubicación de una familia es de los datos más delicados que existen. Por eso se cifran
-hasta las coordenadas (la base de datos no las necesita: las zonas se detectan en el móvil), la
-clave del grupo nunca la ve el servidor, y guardar una posición por grupo hace que la pausa se cumpla
-en origen: lo registrado mientras se estaba en pausa para un grupo nunca le llega. Los mensajes de
-aviso no llevan texto para que el servicio que los entrega no sepa qué dicen, y el mapa va dentro de
-la aplicación para no depender de cargarlo de fuera.</p>
 
 <h2 id="11-paso-a-produccion-en-google-play-el-cuestionario-preparado" class="wp-block-heading has-large-font-size has-text-color" style="color:#0f172a;margin-top:var(--wp--preset--spacing--50);font-weight:700;line-height:1.25">11. Paso a producción en Google Play: el cuestionario, preparado</h2>
 

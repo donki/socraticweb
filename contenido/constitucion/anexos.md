@@ -2,7 +2,7 @@
 - slug: anexos
 - documento: constitucion.md
 - orden: 6
-- actualizado: 2026-09-25
+- actualizado: 2027-01-01
 - lema: El detalle técnico exhaustivo: el núcleo común de cualquier proyecto y los anexos de móvil, escritorio, servidor, código nativo y diseño.
 
 Este es el documento técnico que está debajo de todos los demás. Nació como la norma de las

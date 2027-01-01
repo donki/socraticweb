@@ -2,7 +2,7 @@
 - slug: annexes
 - documento: constitucion.md
 - orden: 6
-- actualizado: 2026-09-25
+- actualizado: 2027-01-01
 - lema: The exhaustive technical detail: the common core of any project and the annexes for mobile, desktop, server, native code, and design.
 
 This is the technical document that sits beneath all the others. It started as the standard for

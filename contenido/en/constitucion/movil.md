@@ -2,14 +2,12 @@
 - slug: mobile
 - documento: CONSTITUCION-MOBILE.md
 - orden: 2
-- actualizado: 2026-10-01
-- lema: Signing, versions, permissions, Google Play rules, the back button, the two apps that use a server and moving to production.
+- actualizado: 2027-01-01
+- lema: Signing, versions, permissions, Google Play rules, the back button and moving to production.
 
 Extends the general constitution for the apps built with .NET MAUI. Each one targets **Android,
-Windows or both**, from the same project. On Google Play there are File Manager, Hiker, Music
-Player, PDF Reader, QuitSmoke, SMS Forwarder, TXT Reader and sOC Uninstaller, which is also on the
-Microsoft Store. Task Manager is distributed outside Play and is the only one with a desktop client
-and a server; Family Together, for family location sharing, is in development.
+Windows or both**, from the same project. What only binds one app is in its own constitution, inside
+its repository.
 
 ## 1. Structure
 
@@ -47,7 +45,7 @@ and TDT Online.
 
 ### 2.3 Two inherited exceptions
 
-**What it says.** Task Manager and TDT Online were registered with their own upload key before this
+**What it says.** Two apps were registered with their own upload key before this
 rule, and on Play it can no longer be changed. What they upload to Play goes with their own key;
 what gets installed over a cable, with the common one. This is not to be repeated.
 
@@ -184,33 +182,6 @@ anywhere. Until .NET MAUI supports it, it is turned off in the manifest. It does
 emulator with an older Android version: only on a real phone with Android 16 (it was discovered
 with File Manager in September 2026).
 
-## 8. Task Manager: account, server and encryption
-
-It is the app with an account and a server, and its description has to match word for word the
-privacy policy and the listing.
-
-- **Sign-in with an account the user already has**, from Google or Microsoft, using the standard
-  sign-in protocol (OAuth 2.0 with PKCE) against the provider itself. We never see the password.
-  Microsoft sign-in is built but hidden until it is tested with a real account.
-- **Server:** a managed database service, hosted in the United Kingdom. It is the only third party,
-  and only as hosting.
-- **What is stored:** tasks, lists, steps, attachments, profiles, groups and their members, and
-  records of what was deleted (only identifier and date, no text).
-- **What is encrypted:** titles, notes, tags, list and step names, attachment names and addresses,
-  group name, nicknames, and from the profile the name, email and photo. With AES-256-GCM.
-- **What is not encrypted, on purpose:** dates, flags, numbers, identifiers, the code for joining a
-  group (it is what gets searched on) and the hash of its password (it has to be compared).
-- **Authorization is checked on the server**, row by row. The app not asking for something protects
-  nothing.
-- **It keeps working without the server**: the data is also on the device; what you lose is sync.
-- **Notification between devices is not instant**, and that is a decision: one pass every 30
-  minutes plus the refresh button.
-
-**Why.** It is the app in the catalog that handles the most personal data, so how it treats that
-data is written down in detail so it can be looked up without opening the code. Instant
-notifications would require Google's notification service and its associated project, and for a
-to-do list it is not worth it.
-
 ## 9. Device testing
 
 **What it says.** There is a reference phone and a reference tablet, and each app's test material
@@ -221,49 +192,6 @@ installed from Google Play, because the signature is different: you have to unin
 
 **Why.** These are errors that throw you off and waste a lot of time the first time; once written
 down, the second time takes ten seconds.
-
-## 10. Family Together: anonymous user, server, notifications and location
-
-Family Together shares location within a closed family group. Its own rules:
-
-- **Anonymous user** created when it is first opened: just a display name and, optionally, a
-  picture. Linking Google or Microsoft is optional and serves to recover the user on a new phone;
-  that link is verified on the server, recovering moves the groups to the new phone, two users are
-  never merged, and an account already linked to someone else is rejected with a notice.
-- **Server:** for now, a managed database service; the goal is our own installation of the same
-  server (open source) in the cloud, in the European Union. **Without a daily backup outside the
-  server it does not go to production**, only the secure web port is opened, admin access uses a
-  key and the dashboards are not public. Without the server the app does not work, because its
-  whole point is sharing.
-- **Row-level permissions on every table**: each person only sees what belongs to their groups, and
-  joining, approving, removing or recovering is only done through server functions that check the
-  role of whoever asks. A test with a user from another group must return nothing.
-- **Encryption:** group name, member names and pictures, zone names **and the coordinates too**,
-  with the group key. That key **never passes through the server in the clear**: it goes from phone
-  to phone encrypted with a key exchange (ECDH). The only things left unencrypted are dates,
-  identifiers, battery and the invitation code.
-- **One position for each group** you share with, encrypted with that group's key, and it is kept
-  for **30 days**; after that it deletes itself.
-- **Instant notifications** with Google's notification service, messaging only: messages carry only
-  identifiers and the text is put together on the phone; recipients are worked out by the server
-  when sending; each notification has an identifier to discard duplicates, and there are separate
-  channels for SOS, zones and requests.
-- **The map** uses a free map library **bundled inside the app** and an open map style that needs no
-  key. No Google Maps and no Google Play services for the map.
-- **Background location** with a foreground service: it is sent when you move more than 25 meters,
-  inaccurate readings are discarded, and offline they are queued with their original time. There
-  is a guide so the manufacturer's battery saver does not cut it off.
-- **Only the last phone that signed in shares location**: when the user is recovered on another
-  one, the previous one stops sending.
-- **Permissions** (precise and background location, foreground service, notifications and camera to
-  read the QR code), all declared in the console, with a video and explained in the listing.
-
-**Why.** A family's location is among the most sensitive data there is. That is why even the
-coordinates are encrypted (the database does not need them: zones are detected on the phone), the
-server never sees the group key, and storing one position per group means pausing is enforced at
-the source: what was recorded while paused for a group never reaches it. Notification messages
-carry no text so that the service delivering them does not know what they say, and the map is
-inside the app so it does not depend on loading it from outside.
 
 ## 11. Moving to production on Google Play: the questionnaire, ready
 

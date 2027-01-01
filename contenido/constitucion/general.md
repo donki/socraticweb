@@ -2,7 +2,7 @@
 - slug: general
 - documento: CONSTITUCION-GENERAL.md
 - orden: 1
-- actualizado: 2026-09-30
+- actualizado: 2027-01-01
 - lema: La capa de arriba: lo que vale para todo el catálogo y lo que se ha aprendido trabajando.
 
 La constitución general es la norma común a **todo**: aplicaciones del móvil, programas de Windows,
@@ -28,8 +28,7 @@ quedó fuera y se usan otros dos con licencias abiertas.
 **Qué dice.** Ninguna aplicación lleva anuncios, rastreadores ni analítica. No se mide al usuario,
 no se le perfila y no se vende nada de lo suyo. No hay excepción ni la habrá. Lo único que se admite
 es el **servicio de avisos de Google** (Firebase Cloud Messaging), y solo esa pieza, cuando una
-función necesita que un aviso llegue al momento con la aplicación cerrada: el SOS de Family
-Together. Nada de los módulos de analítica o de informes de fallos, los mensajes son solo de datos,
+función necesita que un aviso llegue al momento con la aplicación cerrada, por ejemplo un SOS. Nada de los módulos de analítica o de informes de fallos, los mensajes son solo de datos,
 sin texto legible, y su uso consta en la política de privacidad y en la ficha de la tienda.
 
 **Por qué.** Las aplicaciones son de uso libre y se hacen para aprender: no hay nada que
@@ -58,18 +57,11 @@ comodidad: si funcionaría igual sin cuenta, va sin cuenta. Cuando se aplica:
   la ficha de la tienda, y los tres dicen lo mismo.
 - Sigue sin haber anuncios, rastreadores ni analítica.
 
-Hoy son dos: **Task Manager**, porque sin cuenta no hay forma de saber que el móvil y el portátil son
-de la misma persona, y **Family Together**, porque ver dónde está cada miembro de un grupo no existe
-sin servidor.
-
-**Excepción registrada: Family Together entra sin cuenta.** En lugar de pedir una cuenta de Google o
-Microsoft, la aplicación crea un usuario anónimo en el servidor al abrirla por primera vez, sin
-pedir nada. Vincularlo a Google o Microsoft es opcional y solo sirve para recuperarlo en otro móvil.
+Qué aplicaciones tienen cuenta o servidor, y con qué excepciones, está escrito en la constitución
+propia de cada una, en su repositorio.
 
 **Por qué.** Con una cuenta que el usuario ya tiene, nosotros nunca guardamos contraseñas: no hay
-nada que custodiar ni que se pueda robar. La excepción de Family Together se admite porque cada
-persona usa un solo móvil y pedir una cuenta a toda la familia —niños, abuelos— frenaría
-precisamente lo que la aplicación tiene que hacer. Sigue sin haber cuentas ni contraseñas nuestras.
+nada que custodiar ni que se pueda robar.
 
 ### 1.5 Gratis y completo
 

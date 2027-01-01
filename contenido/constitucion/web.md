@@ -2,7 +2,7 @@
 - slug: web
 - documento: CONSTITUCION-WEB.md
 - orden: 5
-- actualizado: 2026-09-29
+- actualizado: 2027-01-01
 - lema: Esta misma web: sin rastreo, con una sola política de privacidad, bilingüe y con cada aplicación explicada pantalla a pantalla.
 
 Amplía la constitución general para esta web y para cualquier servicio en internet del proyecto.
@@ -34,8 +34,7 @@ dispositivos y se rompe menos.
 - Está escrita **en genérico, por casos**: las aplicaciones que funcionan enteras en el dispositivo, y
   las que sincronizan y necesitan cuenta y servidor. Cada una accede solo a lo que necesita para la
   función que anuncia; el detalle de permisos va en su ficha.
-- **Excepción**: una aplicación que trata datos de otro tipo lleva su propio apartado. Hoy es Family
-  Together, que comparte la ubicación dentro de un grupo; su apartado dice qué se envía y cada
+- **Excepción**: una aplicación que trata datos de otro tipo lleva su propio apartado, que dice qué se envía y cada
   cuánto, cómo se cifra, cuánto se guarda, cómo se borra y qué terceros lo reciben, con su nombre,
   porque la ley lo exige.
 - El caso «sincroniza» tiene sus condiciones por escrito: una cuenta que el usuario ya tiene, sin ver
@@ -149,8 +148,8 @@ y parecidos.
 
 ## 5. Servicios de servidor
 
-**Qué dice.** Hoy el único servidor es el servicio de base de datos gestionado de Task Manager (y el
-de Family Together, en desarrollo), y aunque no es nuestro, las reglas son las mismas o más estrictas:
+**Qué dice.** Da igual que el servidor sea propio o de un tercero: las reglas son las mismas o más
+estrictas. Qué servidor usa cada aplicación está en su propia constitución.
 
 - HTTPS obligatorio, secretos fuera del repositorio, autenticación robusta, límite de peticiones y
   registro.

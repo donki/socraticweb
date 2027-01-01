@@ -2,7 +2,7 @@
 - slug: general
 - documento: CONSTITUCION-GENERAL.md
 - orden: 1
-- actualizado: 2026-09-30
+- actualizado: 2027-01-01
 - lema: The top layer: what applies to the whole catalog and what has been learned along the way.
 
 The general constitution is the rule common to **everything**: mobile apps, Windows programs, games,
@@ -27,7 +27,7 @@ left out, and two others with open licenses are used instead.
 **What it says.** No app carries ads, trackers, or analytics. Users are not measured, not profiled,
 and nothing of theirs is sold. There is no exception, and there never will be. The only thing
 allowed is **Google's notification service** (Firebase Cloud Messaging), and only that piece, when a
-feature needs an alert to arrive instantly with the app closed: the SOS in Family Together. None of
+feature needs an alert to arrive instantly with the app closed, such as an SOS. None of
 the analytics or crash reporting modules, the messages carry data only, with no readable text, and
 their use is stated in the privacy policy and on the store listing.
 
@@ -58,19 +58,11 @@ applies:
   the store listing, and all three say the same thing.
 - There are still no ads, trackers, or analytics.
 
-Today there are two: **Task Manager**, because without an account there is no way to know that the
-phone and the laptop belong to the same person, and **Family Together**, because seeing where each
-member of a group is cannot exist without a server.
-
-**Recorded exception: Family Together signs in without an account.** Instead of asking for a Google
-or Microsoft account, the app creates an anonymous user on the server the first time it is opened,
-without asking for anything. Linking it to Google or Microsoft is optional and only serves to
-recover it on another phone.
+Which apps have an account or a server, and with what exceptions, is written in each one's own
+constitution, in its repository.
 
 **Why.** With an account the user already has, we never store passwords: there is nothing to guard
-and nothing that can be stolen. The Family Together exception is allowed because each person uses a
-single phone, and asking the whole family (children, grandparents) for an account would hold back
-exactly what the app has to do. There are still no accounts or passwords of ours.
+and nothing that can be stolen.
 
 ### 1.5 Free and complete
 
